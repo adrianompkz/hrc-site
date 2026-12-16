@@ -72,6 +72,10 @@
 "name": "Gtavares - $10 000 Sunday Super High Roller NLH $500K GTD - A5s - Classic ITM FT"
 },
 {
+"slug": "gtavares-kjo",
+"name": "Gtavares - $10,000 Sunday Super High Roller NLH - KJo"
+},
+{
 "slug": "gtavares-10-000-sunday-super-high-roller-nlh-400k-gtd-k7s-classic-50-left",
 "name": "Gtavares - $10,000 Sunday Super High Roller NLH, $400K GTD - K7s - Classic 50%+ left"
 },
@@ -90,6 +94,14 @@
 {
 "slug": "gtavares-ft-ps-106k-to-1st-55-classic-18-24-left",
 "name": "Gtavares - FT PS $106k to 1st - 55 - Classic 18% - 24% left"
+},
+{
+"slug": "gtavares-q5o",
+"name": "Gtavares - GGMillion$ High Rollers $10,000 - Q5o - Classic 25% - 36% left"
+},
+{
+"slug": "gtavares-qto",
+"name": "Gtavares - GGMillion$ High Rollers $10,000 - QTo - Classic 18% - 24% left"
 },
 {
 "slug": "gtavares-ggmillion-high-rollers-10-000-2m-gtd-k7o-classic-50-left",
@@ -138,6 +150,10 @@
 {
 "slug": "gtavares-ossxl-phil-s-nosebleeds-5k-nlh-kts-classic-bubble-17-left",
 "name": "Gtavares - OSSXL Phil's Nosebleeds - $5K NLH - KTs - Classic Bubble - 17% left"
+},
+{
+"slug": "gtavares-aqs",
+"name": "Gtavares - Triton $50K - AQs"
 },
 {
 "slug": "gtavares-wcoop-01-h-530-wcoop-kickoff-125k-gtd-aqo-classic-18-24-left",
@@ -288,6 +304,14 @@
 "name": "Padilha - $10 000 Thursday Throwdown SHR Bounty $500K GTD - QTo - PKO 50%+ left"
 },
 {
+"slug": "padilha-a4o",
+"name": "Padilha - $10,000 GGMillion$ High Rollers, $2M GTD [2-Day Event] - A4o"
+},
+{
+"slug": "padilha-77",
+"name": "Padilha - $10,000 Sunday Super High Roller NLH - 77"
+},
+{
 "slug": "padilha-10-000-super-monday-super-hr-7-max-500k-gtd-j8o-classic-itm-2-tables",
 "name": "Padilha - $10,000 Super Monday Super HR [7-Max], $500K GTD - J8o - Classic ITM 2 tables"
 },
@@ -306,6 +330,10 @@
 {
 "slug": "padilha-5-250-bounty-hunters-super-high-roller-a9o-pko-itm-ft",
 "name": "Padilha - $5,250 Bounty Hunters Super High Roller - A9o - PKO ITM FT"
+},
+{
+"slug": "padilha-a9o",
+"name": "Padilha - $5,250 Sunday Bounty Hunters Super HR - A9o"
 },
 {
 "slug": "padilha-apt-online-1-050-bounty-hr-7-handed-hyper-turbo-q8s-pko-bubble-17-left",
@@ -826,6 +854,22 @@
 {
 "slug": "volks-apt-online-700-sunday-7-max-challenge-hr-tt-classic-bubble-17-left",
 "name": "Volks - APT Online $700 Sunday 7-Max Challenge HR - TT - Classic Bubble - 17% left"
+},
+{
+"slug": "volks-77",
+"name": "Volks - GGMillion$ High Rollers $10,000 - 77 - Classic 25% - 36% left"
+},
+{
+"slug": "volks-ato",
+"name": "Volks - GGMillion$ High Rollers $10,000 - ATo - Classic 37% - 49% left"
+},
+{
+"slug": "volks-j9s",
+"name": "Volks - GGMillion$ High Rollers $10,000, $1M GTD - J9s"
+},
+{
+"slug": "volks-jto",
+"name": "Volks - GGMillion$ High Rollers $10,000, $1M GTD - JTo"
 },
 {
 "slug": "volks-ggmillion-high-rollers-10-000-2m-gtd-aqo-classic-50-left",
