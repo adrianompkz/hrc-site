@@ -44,11 +44,13 @@ Responder sempre em português.
 1. **Hey JTs (`trainer/jts.json`) não migrou** (4,9 MB, acima do limite de download do claude.ai). O .hrcv
    "Hey - $5,250 Sunday Bounty Hunters Super HR - JTs - PKO 50%+ left" NÃO está na pasta hrcv (16/12): pedir ao usuário.
    Com ele: fase3.py com hero CO e spec "MP R,HJ C,CO R8,SB A,HJ A", trocar `file` da entrada "hey-jts" e apagar o jts.json.
-2. ~~Migrar o Visualizador HRC 2~~ feito em 16/12 (249 árvores, ~340 MB). Ressalva: as 109 mãos sem entrada no Trainer usam a
+2. ~~Migrar o Visualizador HRC 2~~ feito em 16/12 (260 árvores = 249 do Visualizador 2 + 11 do antigo, ~340 MB). Ressalva: as 109 mãos sem entrada no Trainer usam a
    linha até o open deduzida pelas amostras (inferline.py), sem marcar como "não rodado" quem foldou depois do open.
    13 árvores sem .hrcv local (Hey/Selouan 100K SHR, GabRonchi, Gtavares WSOP Paradise) foram copiadas do artefato.
-3. Depois do Visualizador: trocar os links `viz` do `trainer/index.json` (hoje apontam para o claude.ai) e os links
-   "Árvore Completa" das páginas da Mãos VegPool no Notion para `https://adrianompkz.github.io/hrc-site/viz/#<slug>`.
+3. ~~Trocar os links `viz` do Trainer e "Árvore Completa" do Notion~~ feito em 16/12: 138 links do trainer/index.json e
+   138 páginas da Mãos VegPool apontam para `https://adrianompkz.github.io/hrc-site/viz/#<slug>`. Ficaram no claude.ai:
+   Hey JTs (`#jts`, depende da pendência 1), a mão 99 do Visualizador antigo (`Vmr3…#99`, 4,7 MB, não deu para baixar) e Padilha JTs
+   (artefato G6MUUTYneWgwiSVTyRB3n7, outro visualizador).
 
 ## Visualizador — mão nova ou regerar
 - `python ../hrc-scripts/viz_all.py "C:\Users\adria\OneDrive\Desktop\hrcv" trainer/index.json <saida> 8` gera `<saida>/<slug>.txt`
