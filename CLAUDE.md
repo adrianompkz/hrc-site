@@ -10,7 +10,8 @@ Responder sempre em português.
 ## Estrutura
 - `index.html` — redireciona para `trainer/`.
 - `trainer/` — Pre-Flop Trainer: `index.html` (página inteira), `index.json` (lista de mãos/spots) e um slim por mão.
-- `viz/` — (a criar) Visualizador HRC 2.
+- `viz/` — Visualizador HRC 2: `index.html` (sem `#slug` mostra a lista de mãos; `#<slug>` abre `<slug>.txt`),
+  `index.json` ([{slug, name}], gerado dos .txt) e uma árvore `.txt` por mão (gzip+base64, fmt=2).
 - `.nojekyll` — não apagar (sem ele o GitHub Pages ignora alguns arquivos).
 
 ## Limites
@@ -40,13 +41,19 @@ Responder sempre em português.
 - Detalhes completos (layout, PKO, Avg Stack, reações dos vilões): doc `claude/trainer-preflop.md` do projeto "HH de mãos" no claude.ai.
 
 ## Pendências (16/12/2026)
-1. **Hey JTs (`trainer/jts.json`) não migrou** (4,9 MB, acima do limite de download do claude.ai). Regerar com fase3.py a partir do .hrcv
-   (Hey - ... JTs) em formato .txt, trocar `file` da entrada id "hey-jts" no index.json e apagar a referência ao jts.json.
-2. **Migrar o Visualizador HRC 2** para `viz/`: regerar os .txt (extract_rodado.py / fase3.py, poda nova) a partir dos .hrcv locais
-   em vez de baixar do claude.ai (~250 MB). Página-base: `../hrc-scripts` (render.html / visualizador) ou pedir o index.html ao usuário.
-   Pode recolocar as árvores que tinham sido tiradas por falta de espaço.
+1. **Hey JTs (`trainer/jts.json`) não migrou** (4,9 MB, acima do limite de download do claude.ai). O .hrcv
+   "Hey - $5,250 Sunday Bounty Hunters Super HR - JTs - PKO 50%+ left" NÃO está na pasta hrcv (16/12): pedir ao usuário.
+   Com ele: fase3.py com hero CO e spec "MP R,HJ C,CO R8,SB A,HJ A", trocar `file` da entrada "hey-jts" e apagar o jts.json.
+2. ~~Migrar o Visualizador HRC 2~~ feito em 16/12 (249 árvores, ~340 MB). Ressalva: as 109 mãos sem entrada no Trainer usam a
+   linha até o open deduzida pelas amostras (inferline.py), sem marcar como "não rodado" quem foldou depois do open.
+   13 árvores sem .hrcv local (Hey/Selouan 100K SHR, GabRonchi, Gtavares WSOP Paradise) foram copiadas do artefato.
 3. Depois do Visualizador: trocar os links `viz` do `trainer/index.json` (hoje apontam para o claude.ai) e os links
    "Árvore Completa" das páginas da Mãos VegPool no Notion para `https://adrianompkz.github.io/hrc-site/viz/#<slug>`.
+
+## Visualizador — mão nova ou regerar
+- `python ../hrc-scripts/viz_all.py "C:\Users\adria\OneDrive\Desktop\hrcv" trainer/index.json <saida> 8` gera `<saida>/<slug>.txt`
+  para todo .hrcv que ainda não tem .txt em <saida> (mão do Trainer: fase3 com a spec; outras: linha deduzida). Log em `<saida>/_log.json`.
+- Copiar os .txt para `viz/` e regerar `viz/index.json` (slug + campo name de cada .txt).
 
 ## Git
 - Commits pequenos, mensagem em português dizendo o que mudou. Conferir no navegador depois do push (o Pages leva ~1 min).
