@@ -464,12 +464,20 @@
 "name": "Piv - $10,000 Caribbean COLOSSUS NLH 51 Left - BB vs UTG - shape 0.9"
 },
 {
+"slug": "piv-colossus-bb-s09-49l",
+"name": "Piv - $10,000 Caribbean COLOSSUS NLH 49 Left - BB vs UTG - shape 0.9"
+},
+{
 "slug": "piv-colossus-sb",
 "name": "Piv - $10,000 Caribbean COLOSSUS NLH 51 Left - SB vs CO"
 },
 {
 "slug": "piv-colossus-sb-s09",
 "name": "Piv - $10,000 Caribbean COLOSSUS NLH 51 Left - SB vs CO - shape 0.9"
+},
+{
+"slug": "piv-colossus-sb-s09-49l",
+"name": "Piv - $10,000 Caribbean COLOSSUS NLH 49 Left - SB vs CO - shape 0.9"
 },
 {
 "slug": "piv-gopc-237-h-t2-100-global-championship-kqo-classic-bubble-17-left",
