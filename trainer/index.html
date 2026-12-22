@@ -29,7 +29,8 @@ select{background:#35373b;border:1px solid #5d6066;border-radius:6px;padding:7px
 .mom{position:relative;font-size:13px}.mom summary{cursor:pointer;list-style:none;background:#35373b;border:1px solid #5d6066;color:#fff;font-weight:600;border-radius:6px;padding:8px 10px;min-height:38px}
 .mom div{position:absolute;z-index:5;top:44px;left:0;background:#2a2b2e;border:1px solid var(--ln);border-radius:8px;padding:8px;min-width:230px;box-shadow:0 8px 20px #0008}
 .mom label{display:flex;gap:8px;align-items:center;padding:6px 4px;color:var(--ink);font-size:14px;cursor:pointer}.mom input{width:18px;height:18px}
-.mf .mfp{display:grid;gap:10px;min-width:260px}.mf .mfp label{display:grid;grid-template-columns:110px 1fr;align-items:center;color:#d4d6da;font-weight:600;padding:0}.mf .mfp select{max-width:none;width:100%}
+.mf .mfp{display:grid;gap:10px;width:260px}.mf .mfp label{display:grid;grid-template-columns:110px 1fr;align-items:center;color:#d4d6da;font-weight:600;padding:0}.mf .mfp select{max-width:none;width:100%}
+.mf #fTs{font:inherit;font-size:16px;width:100%;height:38px;background:#35373b;border:1px solid #5d6066;border-radius:6px;padding:7px 10px;color:#fff}.mf #fTs::placeholder{color:var(--mut)}
 .lnk{background:none;border:0;color:var(--mut);text-decoration:underline;cursor:pointer;font-size:12px}
 </style>
 <header class="top">
@@ -38,7 +39,7 @@ select{background:#35373b;border:1px solid #5d6066;border-radius:6px;padding:7px
   <label>Sorteio <select id="fMode"><option value="hero" selected>Mão do Hero</option><option value="vpip">VPIP + Close to Bottom</option><option value="edge">Close to Bottom</option><option value="rand">Aleatória do range</option></select></label><span class="mhw"><button class="hlp mh" id="mhlp" aria-label="Sobre os modos de sorteio">?</button><div class="hlpb mhb" id="mhlpb" hidden><b>Modos de sorteio</b><br><b class="hm">Mão do Hero:</b> a mão real do jogador, só no spot em que ele teve dúvida.<br><b class="hm">VPIP + Close to Bottom:</b> qualquer mão que o HRC joga em algum % (fold &lt;97%), mais as mãos da borda do range.<br><b class="hm">Close to Bottom:</b> só as mãos da borda — as últimas que jogam 100% (o vizinho de kicker já não joga 100%), as mistas com fold (3–97%) e as que foldam 100% mas têm vizinho de kicker que joga. Se só AA joga, entram AKs e KK.<br><b class="hm">Aleatória:</b> qualquer mão do range que chega ao spot.</div></span>
   <label>Tipo <select id="fTy"><option value="*">Todos</option><option value="Classic">Classic</option><option value="PKO">PKO</option></select></label>
   <details class="mom" id="fMom"><summary id="momSum">Momento: todos</summary><div id="momList"></div></details>
-  <details class="mom mf" id="fMore"><summary id="moreSum">Mais filtros</summary><div class="mfp"><label>Posição <select id="fPos"></select></label><label>Posição vilão <select id="fVil"></select></label><label>Spot <select id="fSp"></select></label></div></details>
+  <details class="mom mf" id="fMore"><summary id="moreSum">Mais filtros</summary><div class="mfp"><input type="search" id="fTs" placeholder="Pesquisar torneio…" aria-label="Pesquisar torneio" autocomplete="off"><label>Torneio <select id="fTn"></select></label><label>Posição <select id="fPos"></select></label><label>Posição vilão <select id="fVil"></select></label><label>Spot <select id="fSp"></select></label></div></details>
   <div class="stats"><span>Mãos <b id="sN">0</b></span><span>Acertos <b id="sOk">0%</b></span><span>EV perdido <b id="sEv">0,00%</b></span><button class="lnk" id="reset">zerar</button></div>
 </header>
 
@@ -236,7 +237,16 @@ const vilsOf=(h,s)=>s.spec.split(',').filter(Boolean).map(x=>x.split(' ')[0]).fi
 const okS=(h,s)=>{const v=$('fVil').value;return !v||v==='*'||vilsOf(h,s).includes(v)};
 const moms=()=>[...document.querySelectorAll('#momList input:checked')].map(i=>i.value);
 const tyOf=h=>/^PKO/i.test(h.mom)?'PKO':/^MYSTERY/i.test(h.mom)?'Mystery':'Classic';
-const okH=(h,pl)=>(pl==='*'||h.player===pl)&&($('fTy').value==='*'||tyOf(h)===$('fTy').value)&&(!moms().length||moms().includes(h.mom))&&($('fPos').value==='*'||!$('fPos').value||h.hero===$('fPos').value);
+// nome do torneio: título sem a mão, sem o garantido e com "$3 000" = "$3,000"
+const tnOf=h=>h.title.replace(/ - (?:[2-9TJQKA]{2}[so]?\d?(?: \d+)?|\d+)$/,'').replace(/(\d) (?=\d{3}\b)/g,'$1,').replace(/\s*\[2-Day Event\]$/i,'').replace(/(?:,| -)?\s*[$₮][\d.,]+[KM]? GTD$/i,'').trim();
+// busca: todas as palavras digitadas, em qualquer ordem, sem ligar para acento, vírgula, $ ou apóstrofo
+const nrm=t=>t.normalize('NFD').replace(/[\u0300-\u036f,.'’$₮#]/g,'').toLowerCase();
+const tsOk=t=>{const n=nrm(t);return nrm($('fTs').value).split(/\s+/).every(w=>n.includes(w))};
+function fillTn(){const old=$('fTn').value||'*',c={};IDX.forEach(h=>{const t=tnOf(h);if(tsOk(t))c[t]=(c[t]||0)+h.spots.length});
+  const tk=t=>t.replace(/^[^a-z]*(?=[a-z])/i,''),ts=Object.keys(c).sort((a,b)=>tk(a).localeCompare(tk(b))||a.localeCompare(b,undefined,{numeric:true}));
+  $('fTn').innerHTML=`<option value="*">${$('fTs').value.trim()?`Todos (${ts.length})`:'Todos'}</option>`+ts.map(t=>`<option value="${esc(t)}">${esc(t)} (${c[t]})</option>`).join('');
+  $('fTn').value=c[old]?old:'*'}
+const okH=(h,pl)=>tsOk(tnOf(h))&&(!$('fTn').value||$('fTn').value==='*'||tnOf(h)===$('fTn').value)&&(pl==='*'||h.player===pl)&&($('fTy').value==='*'||tyOf(h)===$('fTy').value)&&(!moms().length||moms().includes(h.mom))&&($('fPos').value==='*'||!$('fPos').value||h.hero===$('fPos').value);
 function pool(){const pl=$('fPl').value,c=$('fSp').value,hm=$('fMode').value==='hero',out=[];
   IDX.forEach(h=>{if(!okH(h,pl))return;h.spots.forEach((s,i)=>{if(hm&&h.main!=null&&!(Array.isArray(h.main)?h.main:[h.main]).includes(i))return;if(!okS(h,s))return;if(c==='*'||s.cat===c)out.push([h,s])})});return out}
 function fillSpots(){const pl=$('fPl').value,old=$('fSp').value||'*',n=c=>IDX.filter(h=>okH(h,pl)).reduce((t,h)=>t+h.spots.filter(s=>okS(h,s)&&(c==='*'||s.cat===c)).length,0);
@@ -451,7 +461,7 @@ function drawGrid(){
   else $('gsum').textContent='EV em % do Table Equity comparado ao fold.';
 }
 addEventListener('click',e=>{if(!$('fMom').contains(e.target))$('fMom').open=false;if(!$('fMore').contains(e.target))$('fMore').open=false});
-function moreLbl(){const n=['fPos','fVil','fSp'].filter(i=>$(i).value&&$(i).value!=='*').length;$('moreSum').textContent='Mais filtros'+(n?` (${n})`:'')}
+function moreLbl(){const n=['fTn','fPos','fVil','fSp'].filter(i=>$(i).value&&$(i).value!=='*').length+($('fTs').value.trim()?1:0);$('moreSum').textContent='Mais filtros'+(n?` (${n})`:'')}
 $('pv').onclick=prevHand;
 $('mhlp').onclick=e=>{e.stopPropagation();$('mhlpb').hidden=!$('mhlpb').hidden};$('mhlp').onmouseenter=()=>$('mhlpb').hidden=false;$('mhlp').onmouseleave=()=>$('mhlpb').hidden=true;
 $('hlp').onclick=e=>{e.stopPropagation();$('hlpb').hidden=!$('hlpb').hidden};$('hlp').onmouseenter=()=>$('hlpb').hidden=false;$('hlp').onmouseleave=()=>$('hlpb').hidden=true;
@@ -477,12 +487,14 @@ addEventListener('keydown',e=>{if(e.target.tagName==='SELECT'||e.target.tagName=
   if(!answered&&/^[1-9]$/.test(e.key)){const b=$('acts').querySelectorAll('button')[+e.key-1];if(b)answer(+b.dataset.k)}
   else if(answered&&(e.key==='Enter'||e.key===' '||e.key==='ArrowRight')){e.preventDefault();next()}
   else if(e.key==='ArrowLeft'){e.preventDefault();prevHand()}});
-['fPl','fTy','fPos','fVil','fSp','fMode'].forEach(id=>$(id).onchange=()=>{if(id!=='fSp'&&id!=='fMode')fillSpots();moreLbl();HI=HIST.length-1;next()});
+['fPl','fTy','fTn','fPos','fVil','fSp','fMode'].forEach(id=>$(id).onchange=()=>{if(id!=='fSp'&&id!=='fMode')fillSpots();moreLbl();HI=HIST.length-1;next()});
+let tsT;$('fTs').oninput=()=>{clearTimeout(tsT);tsT=setTimeout(()=>{fillTn();fillSpots();moreLbl();HI=HIST.length-1;next()},300)};
 stats();
 fetch('index.json').then(r=>r.json()).then(j=>{IDX=j;
   $('fPl').innerHTML='<option value="*">Todos</option>'+[...new Set(j.map(h=>h.player))].map(p=>`<option>${esc(p)}</option>`).join('');
   $('momList').innerHTML=[...new Set(j.map(h=>h.mom))].sort().map(m=>`<label><input type="checkbox" value="${esc(m)}">${esc(m)} (${j.filter(h=>h.mom===m).reduce((t,h)=>t+h.spots.length,0)})</label>`).join('');
   $('momList').querySelectorAll('input').forEach(i=>i.onchange=()=>{const m=moms();$('momSum').textContent='Momento: '+(m.length?m.length===1?m[0]:m.length+' selecionados':'todos');fillSpots();HI=HIST.length-1;next()});
+  fillTn();
   const PO=['UTG','EP','MP','MP1','MP2','HJ','CO','BU','SB','BB'],ps=[...new Set(j.map(h=>h.hero))].sort((a,b)=>PO.indexOf(a)-PO.indexOf(b));
   $('fPos').innerHTML='<option value="*">Todas</option>'+ps.map(p=>`<option value="${esc(p)}">${esc(p)} (${j.filter(h=>h.hero===p).reduce((t,h)=>t+h.spots.length,0)})</option>`).join('');
   const vs=[...new Set(j.flatMap(h=>h.spots.flatMap(s=>vilsOf(h,s))))].sort((a,b)=>PO.indexOf(a)-PO.indexOf(b));
