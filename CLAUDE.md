@@ -12,6 +12,8 @@ Responder sempre em português.
 - `trainer/` — Pre-Flop Trainer: `index.html` (página inteira), `index.json` (lista de mãos/spots) e um slim por mão.
 - `viz/` — Visualizador HRC 2: `index.html` (sem `#slug` mostra a lista de mãos; `#<slug>` abre `<slug>.txt`),
   `index.json` ([{slug, name}], gerado dos .txt) e uma árvore `.txt` por mão (gzip+base64, fmt=2).
+- `trainer-drii/` — Trainer pessoal do usuário (dr.drii), separado do Veg Pool: `index.html` só carrega o `../trainer/index.html` (mudança no site vale para os dois; troca título, chave do localStorage e rótulo do link),
+  com `index.json` e slims próprios. Mãos dele NUNCA vão para `trainer/`; as árvores ficam no mesmo `viz/`, com nome "dr.drii - …".
 - `.nojekyll` — não apagar (sem ele o GitHub Pages ignora alguns arquivos).
 
 ## Limites
