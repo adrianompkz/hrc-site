@@ -44,6 +44,14 @@
 "name": "From Piv - $10,000 Sunday Super High Roller NLH, $400K GTD - K2o - Classic ITM 2 tables"
 },
 {
+"slug": "from-piv-17-20-000-nl-hold-em-classic-bubble-17-left-6-left",
+"name": "Piv - #17 $20 000 NL Hold'em - 6 left - Classic Bubble - 17% left"
+},
+{
+"slug": "from-piv-17-20-000-nl-hold-em-classic-bubble-17-left-mais-shorts",
+"name": "Piv - #17 $20 000 NL Hold'em - Stacks mais curtos - Classic Bubble - 17% left"
+},
+{
 "slug": "from-piv-630-ossxl-76-300-000-gtd-high-roller-aqo-classic-itm-ft-fgs1",
 "name": "From Piv - $630 - OSSXL #76 - $300,000 GTD High Roller - AQo - Classic ITM FT fgs1"
 },
@@ -76,6 +84,30 @@
 "name": "GabRonchi - Daily Classic $10 - AJo"
 },
 {
+"slug": "ggmillion-14-10-2026-classic-itm-ft-10",
+"name": "GGMillion$ 14.10.2026 - Classic ITM FT - 10"
+},
+{
+"slug": "ggmillion-14-10-2026-classic-itm-ft-10-2",
+"name": "GGMillion$ 14.10.2026 - Classic ITM FT - 10 - SB apenas flat ou 3bet all-in"
+},
+{
+"slug": "ggmillion-14-10-2026-classic-itm-ft-11",
+"name": "GGMillion$ 14.10.2026 - Classic ITM FT - 11"
+},
+{
+"slug": "ggmillion-14-10-2026-classic-itm-ft-12",
+"name": "GGMillion$ 14.10.2026 - Classic ITM FT - 12"
+},
+{
+"slug": "ggmillion-14-10-2026-classic-itm-ft-13",
+"name": "GGMillion$ 14.10.2026 - Classic ITM FT - 13"
+},
+{
+"slug": "ggmillion-14-10-2026-classic-itm-ft-14",
+"name": "GGMillion$ 14.10.2026 - Classic ITM FT - 14"
+},
+{
 "slug": "ggmillion-14-10-2026-classic-itm-ft-2",
 "name": "GGMillion$ 14.10.2026 - Classic ITM FT - 2"
 },
@@ -88,8 +120,56 @@
 "name": "GGMillion$ 14.10.2026 - Classic ITM FT - 4"
 },
 {
+"slug": "ggmillion-14-10-2026-classic-itm-ft-5",
+"name": "GGMillion$ 14.10.2026 - Classic ITM FT - 5"
+},
+{
+"slug": "ggmillion-14-10-2026-classic-itm-ft-6",
+"name": "GGMillion$ 14.10.2026 - Classic ITM FT - 6"
+},
+{
+"slug": "ggmillion-14-10-2026-classic-itm-ft-7",
+"name": "GGMillion$ 14.10.2026 - Classic ITM FT - 7"
+},
+{
+"slug": "ggmillion-14-10-2026-classic-itm-ft-8",
+"name": "GGMillion$ 14.10.2026 - Classic ITM FT - 8"
+},
+{
+"slug": "ggmillion-14-10-2026-classic-itm-ft-9",
+"name": "GGMillion$ 14.10.2026 - Classic ITM FT - 9"
+},
+{
 "slug": "ggmillion-14-10-classic-itm-ft-1",
 "name": "GGMillion$ 14.10.2026 - Classic ITM FT - 1"
+},
+{
+"slug": "ggmillion-classic-itm-ft-1",
+"name": "GGMillion$ - Classic ITM FT - 1"
+},
+{
+"slug": "ggmillion-classic-itm-ft-2",
+"name": "GGMillion$ - Classic ITM FT - 2"
+},
+{
+"slug": "ggmillion-classic-itm-ft-3",
+"name": "GGMillion$ - Classic ITM FT - 3"
+},
+{
+"slug": "ggmillion-classic-itm-ft-4",
+"name": "GGMillion$ - Classic ITM FT - 4"
+},
+{
+"slug": "ggmillion-classic-itm-ft-5",
+"name": "GGMillion$ - Classic ITM FT - 5"
+},
+{
+"slug": "ggmillion-classic-itm-ft-6",
+"name": "GGMillion$ - Classic ITM FT - 6"
+},
+{
+"slug": "ggmillion-classic-itm-ft-7",
+"name": "GGMillion$ - Classic ITM FT - 7"
 },
 {
 "slug": "gtavares-29-25-000-high-roller-nlh-championship-a8s-classic-bubble-17-left",
@@ -774,6 +854,10 @@
 {
 "slug": "piv-10-000-super-monday-super-hr-7-max-500k-gtd-88-classic-bubble-17-left",
 "name": "Piv -  $10,000 Super Monday Super HR [7-Max], $500K GTD - 88 - Classic Bubble - 17% left"
+},
+{
+"slug": "piv-17-20-000-nl-hold-em-classic-bubble-17-left",
+"name": "Piv - #17 $20 000 NL Hold'em - Classic Bubble - 17% left"
 },
 {
 "slug": "piv-2-500-express-to-30k-super-pass-750k-gtd-final-j5o-classic-25-36-left",
