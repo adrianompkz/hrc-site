@@ -25,6 +25,9 @@ Responder sempre em português.
   (R<bb>; R sem valor = 1º size; A = maior raise/all-in; C = call; X = check). Quem não aparece dá fold.
 - cat: RFI, vs Open, vs 3bet, vs 4bet, vs 5bet, vs Raise-Call, vs Squeeze, vs Limp, vs Iso.
 - Slim novo `<slug>.txt` = gzip+base64 do JSON fmt=2 (estratégia 0..1000, EV em 0,001% TE). c=-2 = nó não rodado; c=-1 = podado.
+- Modo Geral: `geral.json` = {slug do viz: [{p (quem decide), t, spec, cat}]} e `geral/<slug>.txt` (slim com esses spots). Gerados por
+  `../hrc-scripts/geral.py`; o `fase3_viz.py` já grava os dois quando a saída é `trainer/`. **Incluir no commit da mão nova.**
+  Sem eles, a mão aparece no Geral só com os spots do `index.json`. Se a árvore em `viz/` ou os spots do `index.json` mudarem: `python -I ../hrc-scripts/geral.py . <slug>` (sem slug = todas).
 - Slims antigos `.json` (12 mãos do Visualizador antigo) continuam funcionando.
 
 ## Mão nova no Trainer
@@ -40,7 +43,9 @@ Responder sempre em português.
 ## Regras do Trainer (não mudar sem pedido do usuário)
 - Correção: Correto = HRC joga a ação ≥10% E perda ≤0,05% TE; Impreciso = ≥1% ou perda ≤0,02% TE; Erro = resto.
 - Mão do Hero só sorteia mão conhecida e jogada pelo próprio hero: ficam fora `hh` "-", player "Outro" e entradas com `"alheia":1` (mão de outro jogador, ex. mãos de stream do Gtavares). Nos outros sorteios entram normalmente.
-- Sorteios: Mão do Hero (padrão), VPIP + Close to Bottom, Close to Bottom, Aleatória do range.
+- Modos de jogo (24/12/2026): **Spot do Hero** (padrão) = só os spots da dúvida (`main`), com os 4 sorteios; **Geral** = todos os spots
+  rodados diretamente, do hero e dos vilões (quem decide senta no lugar do hero), sem o sorteio Mão do Hero.
+- Sorteios: Mão do Hero (padrão), VPIP + Close to Bottom, Close to Bottom, Aleatória do range. Close to Bottom = até 2 casas de kicker de cada lado da borda (era 1).
 - Detalhes completos (layout, PKO, Avg Stack, reações dos vilões): doc `claude/trainer-preflop.md` do projeto "HH de mãos" no claude.ai.
 
 ## Pendências (16/12/2026)

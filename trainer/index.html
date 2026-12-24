@@ -36,7 +36,8 @@ select{background:#35373b;border:1px solid #5d6066;border-radius:6px;padding:7px
 <header class="top">
   <h1>Pre-Flop Trainer - Veg Pool</h1>
   <label>Jogador <select id="fPl"></select></label>
-  <label>Sorteio <select id="fMode"><option value="hero" selected>Mão do Hero</option><option value="vpip">VPIP + Close to Bottom</option><option value="edge">Close to Bottom</option><option value="rand">Aleatória do range</option></select></label><span class="mhw"><button class="hlp mh" id="mhlp" aria-label="Sobre os modos de sorteio">?</button><div class="hlpb mhb" id="mhlpb" hidden><b>Modos de sorteio</b><br><b class="hm">Mão do Hero:</b> a mão real do jogador, só no spot em que ele teve dúvida.<br><b class="hm">VPIP + Close to Bottom:</b> qualquer mão que o HRC joga em algum % (fold &lt;97%), mais as mãos da borda do range.<br><b class="hm">Close to Bottom:</b> só as mãos da borda — as últimas que jogam 100% (o vizinho de kicker já não joga 100%), as mistas com fold (3–97%) e as que foldam 100% mas têm vizinho de kicker que joga. Se só AA joga, entram AKs e KK.<br><b class="hm">Aleatória:</b> qualquer mão do range que chega ao spot.</div></span>
+  <span class="mhw"><button class="hlp mh" id="ghlp" aria-label="Sobre os modos de jogo">?</button><div class="hlpb mhb" id="ghlpb" hidden><b>Modos de jogo</b><br><b class="hm">Spot do Hero:</b> só os spots que geraram a dúvida, na visão do hero.<br><b class="hm">Geral:</b> todos os spots rodados diretamente no HRC, do hero e dos vilões. Você joga na posição de quem decide. Não tem o sorteio Mão do Hero.</div><label>Modo <select id="fGm"><option value="hero" selected>Spot do Hero</option><option value="geral">Geral</option></select></label></span>
+  <span class="mhw"><button class="hlp mh" id="mhlp" aria-label="Sobre os modos de sorteio">?</button><div class="hlpb mhb" id="mhlpb" hidden><b>Sorteio</b><br><b class="hm">Mão do Hero:</b> a mão real do jogador, só no spot em que ele teve dúvida.<br><b class="hm">VPIP + Close to Bottom:</b> qualquer mão que o HRC joga em algum % (fold &lt;97%), mais as mãos da borda do range.<br><b class="hm">Close to Bottom:</b> só as mãos da borda — as mistas com fold (3–97%), as que jogam 100% e estão a até 2 casas de kicker de uma que já não joga 100%, e as que foldam 100% e estão a até 2 casas de uma que joga. Se só AA joga, entram AKs, AQs, KK e QQ.<br><b class="hm">Aleatória:</b> qualquer mão do range que chega ao spot.</div><label>Sorteio <select id="fMode"></select></label></span>
   <label>Tipo <select id="fTy"><option value="*">Todos</option><option value="Classic">Classic</option><option value="PKO">PKO</option></select></label>
   <details class="mom" id="fMom"><summary id="momSum">Momento: todos</summary><div id="momList"></div></details>
   <details class="mom mf" id="fMore"><summary id="moreSum">Mais filtros</summary><div class="mfp"><input type="search" id="fTs" placeholder="Pesquisar torneio…" aria-label="Pesquisar torneio" autocomplete="off"><label>Torneio <select id="fTn"></select></label><label>Posição <select id="fPos"></select></label><label>Posição vilão <select id="fVil"></select></label><label>Spot <select id="fSp"></select></label></div></details>
@@ -146,7 +147,7 @@ tr.me td{font-weight:700}
 .bfs{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0 8px;font-size:13px;color:var(--mut)}.bfs .bc{display:flex;align-items:baseline;gap:6px;padding:5px 10px;border-radius:6px;color:#111}.bfs .bc b{font-size:15px}.bfs .bc small{font-size:11px}
 .pv{margin-top:8px;background:none;border:1px solid #6a6d72;color:#ffffff;font-weight:600;border-radius:8px;padding:8px 12px;cursor:pointer;font-size:13px}.pv:hover{background:#2f3135}.pv[disabled]{opacity:.7;cursor:default}
 .crow{position:relative;display:flex;align-items:center;gap:8px}.crow .chips{flex:1}.hlp{flex:none;margin-top:10px;width:20px;height:20px;border-radius:50%;border:1px solid #ffffff22;background:none;color:#777;font-size:11px;font-weight:700;cursor:pointer;padding:0;line-height:18px}.hlp:hover{color:#ccc;border-color:#ffffff55}
-.hlpb{position:absolute;right:0;top:40px;z-index:4;width:250px;background:#111;border:1px solid var(--ln);border-radius:8px;padding:10px 12px;font-size:12.5px;line-height:1.5;color:#ddd;box-shadow:0 8px 20px #000a}.hlpb[hidden]{display:none}.mhw{position:relative;display:inline-flex;align-items:center;margin-left:-4px}.hlp.mh{margin-top:0}.hlpb.mhb{left:auto;right:-6px;top:30px;width:360px;z-index:60;text-align:left;font-weight:400}.hlpb .hm{color:#fff;font-weight:600}
+.hlpb{position:absolute;right:0;top:40px;z-index:4;width:250px;background:#111;border:1px solid var(--ln);border-radius:8px;padding:10px 12px;font-size:12.5px;line-height:1.5;color:#ddd;box-shadow:0 8px 20px #000a}.hlpb[hidden]{display:none}.mhw{position:relative;display:inline-flex;align-items:center;gap:6px}.hlp.mh{margin-top:0}.hlpb.mhb{left:-6px;right:auto;top:34px;width:min(360px,calc(100vw - 28px));z-index:60;text-align:left;font-weight:400}.hlpb .hm{color:#fff;font-weight:600}
 .bfh{font-size:15px;margin:16px 0 8px}.bfd summary{cursor:pointer;color:var(--mut);font-size:13px;margin-bottom:8px}.bfd[open] summary{margin-bottom:8px}#gcard{margin-top:4px}.bfw{overflow-x:auto}
 .bft{border-collapse:collapse;font-size:12px;width:auto;min-width:100%;background:#fff;color:#111}.bft th,.bft td{border:1px solid #fff;padding:4px 6px;text-align:center;white-space:nowrap}.bft th{background:#f4f4f4;color:#555;font-weight:600}.bft th small,.bft td small{display:block;font-size:10px;font-weight:400}.bft td b{font-size:13px}.bft tr.me th{background:#f5d94a;color:#111}
 .rtb{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}#vmt{flex:1;min-width:0}.vmh .rtb button{width:auto;height:auto;white-space:nowrap;background:#232427;color:var(--ink);border:1px solid var(--ln);border-radius:6px;padding:5px 10px;cursor:pointer;font-size:13px}.rtb button.on{background:#fff;color:#111}.rl{color:var(--mut);font-size:12px;margin:2px 0 6px}
@@ -178,7 +179,7 @@ const rgb=c=>`rgb(${c[0]},${c[1]},${c[2]})`,mix=(a,b,t)=>a.map((v,i)=>Math.round
 const FOLD=[246,246,246],CALL=[190,225,190],ALLIN=[225,190,225],BS=[255,255,128],BL=[255,128,192];
 const fmt=(x,d=2)=>x.toFixed(d).replace('.',','),sg=(x,d=2)=>(x<0?'−':'+')+fmt(Math.abs(x),d);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let IDX=[],CACHE={},cur=null,answered=false,view='s';
+let IDX=[],GER={},CACHE={},cur=null,answered=false,view='s';
 let ST={n:0,ok:0,ev:0};try{ST=JSON.parse(localStorage.getItem('vp-trainer'))||ST}catch(e){}
 const save=()=>{try{localStorage.setItem('vp-trainer',JSON.stringify(ST))}catch(e){}};
 function stats(){$('sN').textContent=ST.n;$('sOk').textContent=ST.n?Math.round(ST.ok/ST.n*100)+'%':'0%';$('sEv').textContent=fmt(ST.ev,2)+'% TE'}
@@ -191,10 +192,10 @@ async function loadJ(u){const r=await fetch(u);if(!r.ok)throw new Error('arquivo
   if(b[0]===0x1f&&b[1]===0x8b){const st=new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'));return fmt2(JSON.parse(await new Response(st).text()))}
   return fmt2(JSON.parse(new TextDecoder().decode(b)))}
 async function getHand(h){
-  if(CACHE[h.id])return CACHE[h.id];
+  const u=geral()&&GER[slugOf(h)]?'geral/'+slugOf(h)+'.txt':h.file;if(CACHE[u])return CACHE[u];
   $('ctx').textContent='Carregando a árvore de '+h.player+'…';
-  const j=await loadJ(h.file);const hd=j.settings.handdata,N=hd.stacks.length;
-  return CACHE[h.id]={D:j.nodes,TE:j.te,hd,N,BB:hd.blinds[0],names:POS[N],em:j.settings.eqmodel,BF:j.bf};
+  const j=await loadJ(u);const hd=j.settings.handdata,N=hd.stacks.length;
+  return CACHE[u]={D:j.nodes,TE:j.te,hd,N,BB:hd.blinds[0],names:POS[N],em:j.settings.eqmodel,BF:j.bf};
 }
 function colors(v){
   const rs=v.a.map((a,i)=>[a,i]).filter(([a])=>a[0]===3&&!(a[1]&16)).sort((x,y)=>x[0][2]-y[0][2]),sh={};
@@ -233,8 +234,15 @@ function resolve(T,spec,hero){
 const anteOf=(T,p)=>{const an=T.hd.blinds[2]||0;if(!an)return 0;return /BB|BIG/i.test(T.hd.anteType||'')?(p===T.N-1?an:0):an};
 
 const CATS=['RFI','vs Open','vs 3bet','vs 4bet','vs 5bet','vs Raise-Call','vs Squeeze','vs Limp','vs Iso'];
-const vilsOf=(h,s)=>s.spec.split(',').filter(Boolean).map(x=>x.split(' ')[0]).filter((p,i,a)=>p!==h.hero&&a.indexOf(p)===i);
-const okS=(h,s)=>{const v=$('fVil').value;return !v||v==='*'||vilsOf(h,s).includes(v)};
+// Modo de jogo. Spot do Hero = só os spots da dúvida (main). Geral = todos os rodados direto (geral.json), do hero e dos vilões
+const geral=()=>$('fGm').value==='geral',slugOf=h=>(h.viz||'').split('#').pop(),posOf=(h,s)=>s.p||h.hero;
+const spotsOf=h=>{if(geral())return GER[slugOf(h)]||h.spots;if($('fMode').value==='hero'&&!mhOk(h))return [];
+  const m=h.main==null?[h.spots.length-1]:[].concat(h.main);return h.spots.filter((s,i)=>m.includes(i))};
+const SORT=[['hero','Mão do Hero'],['vpip','VPIP + Close to Bottom'],['edge','Close to Bottom'],['rand','Aleatória do range']];
+function fillMode(){const old=$('fMode').value;$('fMode').innerHTML=SORT.filter(o=>o[0]!=='hero'||!geral()).map(o=>`<option value="${o[0]}">${o[1]}</option>`).join('');
+  $('fMode').value=old&&!(old==='hero'&&geral())?old:geral()?'vpip':'hero'}
+const vilsOf=(h,s)=>s.spec.split(',').filter(Boolean).map(x=>x.split(' ')[0]).filter((p,i,a)=>p!==posOf(h,s)&&a.indexOf(p)===i);
+const okS=(h,s)=>{const v=$('fVil').value,p=$('fPos').value;return (!p||p==='*'||posOf(h,s)===p)&&(!v||v==='*'||vilsOf(h,s).includes(v))};
 const moms=()=>[...document.querySelectorAll('#momList input:checked')].map(i=>i.value);
 const tyOf=h=>/^PKO/i.test(h.mom)?'PKO':/^MYSTERY/i.test(h.mom)?'Mystery':'Classic';
 // nome do torneio: título sem a mão, sem o garantido e com "$3 000" = "$3,000"
@@ -242,16 +250,16 @@ const tnOf=h=>h.title.replace(/ - (?:[2-9TJQKA]{2}[so]?\d?(?: \d+)?|\d+)$/,'').r
 // busca: todas as palavras digitadas, em qualquer ordem, sem ligar para acento, vírgula, $ ou apóstrofo
 const nrm=t=>t.normalize('NFD').replace(/[\u0300-\u036f,.'’$₮#]/g,'').toLowerCase();
 const tsOk=t=>{const n=nrm(t);return nrm($('fTs').value).split(/\s+/).every(w=>n.includes(w))};
-function fillTn(){const old=$('fTn').value||'*',c={};IDX.forEach(h=>{const t=tnOf(h);if(tsOk(t))c[t]=(c[t]||0)+h.spots.length});
+function fillTn(){const old=$('fTn').value||'*',c={};IDX.forEach(h=>{const t=tnOf(h),n=spotsOf(h).length;if(n&&tsOk(t))c[t]=(c[t]||0)+n});
   const tk=t=>t.replace(/^[^a-z]*(?=[a-z])/i,''),ts=Object.keys(c).sort((a,b)=>tk(a).localeCompare(tk(b))||a.localeCompare(b,undefined,{numeric:true}));
   $('fTn').innerHTML=`<option value="*">${$('fTs').value.trim()?`Todos (${ts.length})`:'Todos'}</option>`+ts.map(t=>`<option value="${esc(t)}">${esc(t)} (${c[t]})</option>`).join('');
   $('fTn').value=c[old]?old:'*'}
-const okH=(h,pl)=>tsOk(tnOf(h))&&(!$('fTn').value||$('fTn').value==='*'||tnOf(h)===$('fTn').value)&&(pl==='*'||h.player===pl)&&($('fTy').value==='*'||tyOf(h)===$('fTy').value)&&(!moms().length||moms().includes(h.mom))&&($('fPos').value==='*'||!$('fPos').value||h.hero===$('fPos').value);
+const okH=(h,pl)=>tsOk(tnOf(h))&&(!$('fTn').value||$('fTn').value==='*'||tnOf(h)===$('fTn').value)&&(pl==='*'||h.player===pl)&&($('fTy').value==='*'||tyOf(h)===$('fTy').value)&&(!moms().length||moms().includes(h.mom));
 // Mão do Hero: só mão conhecida e jogada pelo próprio hero (fora: hh "-", player "Outro" e alheia:1 = mão de outro jogador, ex. stream)
 const mhOk=h=>/^[2-9TJQKA]{2}[so]?$/.test(h.hh||'')&&h.player!=='Outro'&&!h.alheia;
-function pool(){const pl=$('fPl').value,c=$('fSp').value,hm=$('fMode').value==='hero',out=[];
-  IDX.forEach(h=>{if(!okH(h,pl)||(hm&&!mhOk(h)))return;h.spots.forEach((s,i)=>{if(hm&&h.main!=null&&!(Array.isArray(h.main)?h.main:[h.main]).includes(i))return;if(!okS(h,s))return;if(c==='*'||s.cat===c)out.push([h,s])})});return out}
-function fillSpots(){const pl=$('fPl').value,old=$('fSp').value||'*',n=c=>IDX.filter(h=>okH(h,pl)).reduce((t,h)=>t+h.spots.filter(s=>okS(h,s)&&(c==='*'||s.cat===c)).length,0);
+function pool(){const pl=$('fPl').value,c=$('fSp').value,out=[];
+  IDX.forEach(h=>{if(!okH(h,pl))return;spotsOf(h).forEach(s=>{if(!okS(h,s))return;if(c==='*'||s.cat===c)out.push([h,s])})});return out}
+function fillSpots(){const pl=$('fPl').value,old=$('fSp').value||'*',n=c=>IDX.filter(h=>okH(h,pl)).reduce((t,h)=>t+spotsOf(h).filter(s=>okS(h,s)&&(c==='*'||s.cat===c)).length,0);
   $('fSp').innerHTML=`<option value="*">Any (${n('*')})</option>`+CATS.map(c=>`<option value="${c}"${n(c)?'':' disabled'}>${c} (${n(c)})</option>`).join('');
   $('fSp').value=[...$('fSp').options].some(o=>o.value===old&&!o.disabled)?old:'*'}
 const gOf=hand=>{const a=RK.indexOf(hand[0]),b=RK.indexOf(hand[1]);return a===b?a*13+a:(hand[2]==='s'?Math.max(a,b)*13+Math.min(a,b):Math.min(a,b)*13+Math.max(a,b))};
@@ -261,16 +269,17 @@ function pickHand(v,reach,mode){
   for(let g=0;g<169;g++){if(reach[g]<0.03)continue;cand.push({g,w:reach[g]*CB(g)})}
   if((mode==='edge'||mode==='vpip')&&fi>=0){
     const ok=g=>reach[g]>=0.03,ff=g=>v.s[g][fi]/1e4;
-    const nb=g=>{const r=Math.floor(g/13),c=g%13,o=[];if(r===c){if(r<12)o.push((r+1)*14);if(r>0)o.push((r-1)*14)}
-      else{const hi=Math.max(r,c),lo=Math.min(r,c),su=r>c,id=(h,l)=>su?h*13+l:l*13+h;if(lo+1<hi)o.push(id(hi,lo+1));if(lo>0)o.push(id(hi,lo-1))}
+    const nb=g=>{   // vizinhos de kicker a 1 e 2 casas
+      const r=Math.floor(g/13),c=g%13,o=[];for(const d of [1,2]){if(r===c){if(r+d<13)o.push((r+d)*14);if(r-d>=0)o.push((r-d)*14)}
+      else{const hi=Math.max(r,c),lo=Math.min(r,c),su=r>c,id=(h,l)=>su?h*13+l:l*13+h;if(lo+d<hi)o.push(id(hi,lo+d));if(lo-d>=0)o.push(id(hi,lo-d))}}
       return o.filter(ok)};
     const keep=cand.filter(c=>{const f=ff(c.g);
       if(f>0.03&&f<0.97)return true;                                   // mix com fold
-      if(f<=0.03)return nb(c.g).some(n=>ff(n)>0.03);                   // última mão puro VPIP (vizinho de kicker não é puro VPIP)
+      if(f<=0.03)return nb(c.g).some(n=>ff(n)>0.03);                   // últimas mãos puro VPIP (a até 2 casas de uma que não é)
       return nb(c.g).some(n=>ff(n)<0.995)});
-    if(mode==='vpip')cand.forEach(c=>{if(ff(c.g)<0.97&&!keep.includes(c))keep.push(c)});                           // puro fold a 1 kicker de mão com algum VPIP
+    if(mode==='vpip')cand.forEach(c=>{if(ff(c.g)<0.97&&!keep.includes(c))keep.push(c)});                           // modo vpip: entra tudo que joga
     const played=cand.filter(c=>ff(c.g)<0.9).map(c=>c.g);
-    if(played.length===1&&played[0]===168){for(const x of [167,154]){const c=cand.find(z=>z.g===x);if(c&&!keep.includes(c))keep.push(c)}}
+    if(played.length===1&&played[0]===168){for(const x of [167,166,154,140]){const c=cand.find(z=>z.g===x);if(c&&!keep.includes(c))keep.push(c)}}
     const cf=v.a.length===2&&v.a.some(x=>x[0]===0)&&v.a.some(x=>x[0]===2);
     if(cf){const i=keep.findIndex(c=>c.g===168);if(i>=0&&keep.length>1)keep.splice(i,1)}
     if(keep.length){cand.length=0;cand.push(...keep)}}
@@ -288,9 +297,10 @@ async function next(){
   P=P.sort(()=>Math.random()-.5);if(P.length>1&&last)P.sort((a,b)=>(a[1]===last)-(b[1]===last));
   for(const [h,s] of P){
     let T;try{T=await getHand(h)}catch(e){continue}
-    let R;try{R=resolve(T,s.spec,h.hero)}catch(e){continue}
+    let R;try{R=resolve(T,s.spec,posOf(h,s))}catch(e){continue}
     let g;if(mode==='hero'&&/^[2-9TJQKA]{2}[so]?$/.test(h.hh||'')){g=gOf(h.hh)}else g=pickHand(R.v,R.reach,mode==='hero'?'random':mode);
-    last=s;cur={h,s,T,R,g};HIST=HIST.slice(0,HI+1);HIST.push(cur);HI=HIST.length-1;answered=false;view='s';draw();return}
+    last=s;cur={h:{...h,hero:posOf(h,s)},s,T,R,g,real:mode==='hero'};   // no Geral, h.hero = quem decide no spot
+    HIST=HIST.slice(0,HI+1);HIST.push(cur);HI=HIST.length-1;answered=false;view='s';draw();return}
   clearUI();$('ctx').textContent=mode==='hero'?'Nesse filtro, a mão do hero não chega a nenhum spot.':'Não consegui abrir nenhum spot desse filtro.';
 }
 function clearUI(){$('sdesc').innerHTML='';$('dt').hidden=true;$('vt').hidden=true;$('vm').hidden=true;$('bfcard').hidden=true;$('bfs').innerHTML='';$('chips').innerHTML='';$('tbl').innerHTML='';$('hname').textContent='';$('acts').innerHTML='';$('res').innerHTML='';$('atb').innerHTML='';$('lkw').innerHTML='';$('nxw').innerHTML='';$('gcard').hidden=true;$('ph').hidden=false}
@@ -324,7 +334,7 @@ function draw(){$('pv').disabled=HI<=0;
   $('chips').innerHTML=`${pz.length?`<span class="chip">${ic.p}<b>${X}</b> restantes</span><span class="chip">${ic.t}<b>${Y}</b> ITM</span>`:''}<span class="chip">${ic.b}Avg Stack <b>${fmt(avg/T.BB,1)}bb</b></span>${pk?`<span class="chip" title="Estimado pela premiação e pelo total de fichas">Stack inicial ≈ <b>${fmt(pk.startBB,1)}bb</b></span><span class="chip" title="Mesma escala dos bounties da mesa (o que se ganha ao eliminar). Bounty cheio: $${Math.round(pk.bs).toLocaleString('pt-BR')}">Bounty inicial <b>$${Math.round(pk.bs*pk.fac).toLocaleString('pt-BR')}</b></span>`:''}</div>
 `;
   $('vm').hidden=true;$('vt').hidden=true;$('dt').hidden=true;if(!cur.cards)cur.cards=suits(g);if(!cur.rng)cur.rng=1+Math.floor(Math.random()*100);drawTable();$('bfcard').hidden=true;$('bfs').innerHTML='';
-  $('hname').textContent=hn(g)+' no '+h.hero+($('fMode').value==='hero'?' (mão real do hero)':'');
+  $('hname').textContent=hn(g)+' no '+h.hero+(cur.real?' (mão real do hero)':'');
   const cols=colors(R.v);
   $('acts').classList.remove('done');  $('acts').innerHTML=R.v.a.map((a,k)=>`<button data-k="${k}" style="background:${rgb(cols[k])}">${esc(actName(a,T.BB))}<small>${k+1}</small></button>`).join('');
   $('acts').querySelectorAll('button').forEach(b=>b.onclick=()=>answer(+b.dataset.k));
@@ -465,7 +475,9 @@ function drawGrid(){
 addEventListener('click',e=>{if(!$('fMom').contains(e.target))$('fMom').open=false;if(!$('fMore').contains(e.target))$('fMore').open=false});
 function moreLbl(){const n=['fTn','fPos','fVil','fSp'].filter(i=>$(i).value&&$(i).value!=='*').length+($('fTs').value.trim()?1:0);$('moreSum').textContent='Mais filtros'+(n?` (${n})`:'')}
 $('pv').onclick=prevHand;
-$('mhlp').onclick=e=>{e.stopPropagation();$('mhlpb').hidden=!$('mhlpb').hidden};$('mhlp').onmouseenter=()=>$('mhlpb').hidden=false;$('mhlp').onmouseleave=()=>$('mhlpb').hidden=true;
+for(const id of['ghlp','mhlp']){const b=$(id),p=$(id+'b'),
+    open=()=>{p.hidden=false;p.style.left='';const z=+document.body.style.zoom||1,x=p.getBoundingClientRect().right-(innerWidth-14);if(x>0)p.style.left=(-6-x/z)+'px'};   // não passa da borda da tela
+  b.onclick=e=>{e.stopPropagation();if(p.hidden)open();else p.hidden=true};b.onmouseenter=open;b.onmouseleave=()=>p.hidden=true}
 $('hlp').onclick=e=>{e.stopPropagation();$('hlpb').hidden=!$('hlpb').hidden};$('hlp').onmouseenter=()=>$('hlpb').hidden=false;$('hlp').onmouseleave=()=>$('hlpb').hidden=true;
 $('tbl').addEventListener('click',e=>{const g=e.target.closest('.seat');if(g){$('vt').hidden=true;openV(+g.dataset.p)}});
 $('tbl').addEventListener('mousemove',e=>{const g=e.target.closest('.seat');const t=$('vt');if(!g){t.hidden=true;return}
@@ -489,19 +501,21 @@ addEventListener('keydown',e=>{if(e.target.tagName==='SELECT'||e.target.tagName=
   if(!answered&&/^[1-9]$/.test(e.key)){const b=$('acts').querySelectorAll('button')[+e.key-1];if(b)answer(+b.dataset.k)}
   else if(answered&&(e.key==='Enter'||e.key===' '||e.key==='ArrowRight')){e.preventDefault();next()}
   else if(e.key==='ArrowLeft'){e.preventDefault();prevHand()}});
-['fPl','fTy','fTn','fPos','fVil','fSp','fMode'].forEach(id=>$(id).onchange=()=>{if(id!=='fSp'&&id!=='fMode')fillSpots();moreLbl();HI=HIST.length-1;next()});
+['fPl','fTy','fTn','fPos','fVil','fSp','fMode','fGm'].forEach(id=>$(id).onchange=()=>{if(id==='fGm')fillMode();if(id==='fMode'||id==='fGm')fillLists();else if(id!=='fSp')fillSpots();moreLbl();HI=HIST.length-1;next()});
 let tsT;$('fTs').oninput=()=>{clearTimeout(tsT);tsT=setTimeout(()=>{fillTn();fillSpots();moreLbl();HI=HIST.length-1;next()},300)};
 stats();
-fetch('index.json').then(r=>r.json()).then(j=>{IDX=j;
+// listas dos filtros, com a contagem do modo escolhido
+const PO=['UTG','EP','MP','MP1','MP2','HJ','CO','BU','SB','BB'];
+function fillPos(id,of){const old=$(id).value,c={};IDX.forEach(h=>spotsOf(h).forEach(s=>of(h,s).forEach(p=>c[p]=(c[p]||0)+1)));
+  $(id).innerHTML='<option value="*">Todas</option>'+PO.filter(p=>c[p]).map(p=>`<option value="${p}">${p} (${c[p]})</option>`).join('');$(id).value=c[old]?old:'*'}
+function fillLists(){
+  document.querySelectorAll('#momList label').forEach(l=>{const m=l.querySelector('input').value;l.querySelector('span').textContent=`${m} (${IDX.filter(h=>h.mom===m).reduce((t,h)=>t+spotsOf(h).length,0)})`});
+  fillTn();fillPos('fPos',(h,s)=>[posOf(h,s)]);fillPos('fVil',vilsOf);fillSpots()}
+Promise.all([fetch('index.json').then(r=>r.json()),fetch('geral.json').then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([j,g])=>{IDX=j;GER=g;fillMode();
   $('fPl').innerHTML='<option value="*">Todos</option>'+[...new Set(j.map(h=>h.player))].map(p=>`<option>${esc(p)}</option>`).join('');
-  $('momList').innerHTML=[...new Set(j.map(h=>h.mom))].sort().map(m=>`<label><input type="checkbox" value="${esc(m)}">${esc(m)} (${j.filter(h=>h.mom===m).reduce((t,h)=>t+h.spots.length,0)})</label>`).join('');
+  $('momList').innerHTML=[...new Set(j.map(h=>h.mom))].sort().map(m=>`<label><input type="checkbox" value="${esc(m)}"><span></span></label>`).join('');
   $('momList').querySelectorAll('input').forEach(i=>i.onchange=()=>{const m=moms();$('momSum').textContent='Momento: '+(m.length?m.length===1?m[0]:m.length+' selecionados':'todos');fillSpots();HI=HIST.length-1;next()});
-  fillTn();
-  const PO=['UTG','EP','MP','MP1','MP2','HJ','CO','BU','SB','BB'],ps=[...new Set(j.map(h=>h.hero))].sort((a,b)=>PO.indexOf(a)-PO.indexOf(b));
-  $('fPos').innerHTML='<option value="*">Todas</option>'+ps.map(p=>`<option value="${esc(p)}">${esc(p)} (${j.filter(h=>h.hero===p).reduce((t,h)=>t+h.spots.length,0)})</option>`).join('');
-  const vs=[...new Set(j.flatMap(h=>h.spots.flatMap(s=>vilsOf(h,s))))].sort((a,b)=>PO.indexOf(a)-PO.indexOf(b));
-  $('fVil').innerHTML='<option value="*">Todas</option>'+vs.map(p=>`<option value="${esc(p)}">${esc(p)} (${j.reduce((t,h)=>t+h.spots.filter(s=>vilsOf(h,s).includes(p)).length,0)})</option>`).join('');
-  fillSpots();next()}).catch(e=>{$('ctx').textContent='Erro ao carregar as mãos: '+e.message});
+  fillLists();next()}).catch(e=>{$('ctx').textContent='Erro ao carregar as mãos: '+e.message});
 }
 </script>
 </body>
