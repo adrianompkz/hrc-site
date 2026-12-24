@@ -14,6 +14,7 @@ Responder sempre em português.
   `index.json` ([{slug, name}], gerado dos .txt) e uma árvore `.txt` por mão (gzip+base64, fmt=2).
 - `trainer-drii/` — Trainer pessoal do usuário (dr.drii), separado do Veg Pool: `index.html` só carrega o `../trainer/index.html` (mudança no site vale para os dois; troca título, chave do localStorage e rótulo do link),
   com `index.json` e slims próprios. Mãos dele NUNCA vão para `trainer/`; as árvores ficam no mesmo `viz/`, com nome "dr.drii - …".
+  Modo Geral dele: `trainer-drii/geral.json` e `trainer-drii/geral/` (funções `mao()` e `gravar()` do geral.py, com a pasta trocada).
 - `.nojekyll` — não apagar (sem ele o GitHub Pages ignora alguns arquivos).
 
 ## Limites
