@@ -464,6 +464,10 @@
 "name": "Padilha - $10 000 Thursday Throwdown SHR Bounty $500K GTD - QTo - PKO 50%+ left"
 },
 {
+"slug": "padilha-8-5-000-6-handed-nlh-championship-a3o-classic-bubble-17-left",
+"name": "Padilha - #8 $5,000 6-Handed NLH Championship - A3o - Classic Bubble - 17% left"
+},
+{
 "slug": "padilha-a4o",
 "name": "Padilha - $10,000 GGMillion$ High Rollers, $2M GTD [2-Day Event] - A4o"
 },
@@ -504,8 +508,44 @@
 "name": "Padilha - Euro High Roller - $150,000 GTD - ATs - Classic 18% - 24% left"
 },
 {
+"slug": "padilha-ft-triton-1",
+"name": "Padilha - FT Triton - 1 - Classic ITM FT"
+},
+{
+"slug": "padilha-ft-triton-2",
+"name": "Padilha - FT Triton - 2 - Classic ITM FT"
+},
+{
+"slug": "padilha-ft-triton-3",
+"name": "Padilha - FT Triton - 3 - Classic ITM FT"
+},
+{
+"slug": "padilha-ft-triton-3-lock2",
+"name": "Padilha - FT Triton - 3 - Lock2 - Classic ITM FT"
+},
+{
+"slug": "padilha-ft-triton-4",
+"name": "Padilha - FT Triton - 4 - Classic ITM FT"
+},
+{
+"slug": "padilha-ft-triton-5",
+"name": "Padilha - FT Triton - 5 - Classic ITM FT"
+},
+{
+"slug": "padilha-ft-triton-6",
+"name": "Padilha - FT Triton - 6 - Classic ITM FT"
+},
+{
 "slug": "padilha-ggmillion-high-rollers-10-000-2m-gtd-2-day-event-a8o-classic-37-49-left",
 "name": "Padilha - GGMillion$ High Rollers $10,000, $2M GTD [2-Day Event] - A8o - Classic 37% - 49% left"
+},
+{
+"slug": "padilha-monday-monster-stack-hr-1-050-77-classic-itm-ft",
+"name": "Padilha - Monday Monster Stack HR $1 050 - 77 - Classic ITM FT"
+},
+{
+"slug": "padilha-monday-monster-stack-hr-1-050-a3o-classic-itm-2-tables",
+"name": "Padilha - Monday Monster Stack HR $1 050 - A3o - Classic ITM 2 tables"
 },
 {
 "slug": "padilha-phil-s-thrill-venom-special-qto-classic-bubble-17-left",
@@ -540,6 +580,14 @@
 "name": "Padilha - Venom Special - $100,000 GTD - K7s - Classic 18% - 24% left"
 },
 {
+"slug": "padilha-venom-special-sunday-banana-500-000-gtd-kjs-classic-itm-ft",
+"name": "Padilha - Venom Special Sunday Banana - $500,000 GTD - KJs - Classic ITM FT"
+},
+{
+"slug": "padilha-venom-special-sunday-banana-500-000-gtd-q6o-classic-itm-ft",
+"name": "Padilha - Venom Special Sunday Banana - $500,000 GTD - Q6o - Classic ITM FT"
+},
+{
 "slug": "padilha-wcoop-85-h-5-200-nlhe-super-tuesday-high-roller-88-classic-18-24-left",
 "name": "Padilha - WCOOP 85-H $5,200 NLHE [Super Tuesday High Roller] - 88 - Classic 18% - 24% left"
 },
@@ -548,20 +596,68 @@
 "name": "Padilha - WCOOP 85-H $5,200 NLHE [Super Tuesday High Roller] - Q5o - Classic ITM FT"
 },
 {
+"slug": "padilha-wsop-hr-1-500-tuesday-deepstack-hr-kqo-classic-itm-ft",
+"name": "Padilha - WSOP HR $1 500 Tuesday Deepstack HR - KQo - Classic ITM FT"
+},
+{
+"slug": "padilha-wsop-hr-1-500-tuesday-deepstack-hr-q8s-classic-itm-ft",
+"name": "Padilha - WSOP HR $1 500 Tuesday Deepstack HR - Q8s - Classic ITM FT"
+},
+{
+"slug": "padilha-wsop-hr-1-500-tuesday-deepstack-hr-t8s-classic-itm-ft",
+"name": "Padilha - WSOP HR $1 500 Tuesday Deepstack HR - T8s - Classic ITM FT"
+},
+{
+"slug": "padilha-wsop-hr-3-000-prime-time-66-classic-bubble-17-left",
+"name": "Padilha - WSOP HR $3 000 Prime Time - 66 - Classic Bubble - 17% left"
+},
+{
+"slug": "padilha-wsop-hr-3-000-prime-time-77-classic-bubble-17-left",
+"name": "Padilha - WSOP HR $3 000 Prime Time - 77 - Classic Bubble - 17% left"
+},
+{
+"slug": "padilha-wsop-hr-3-000-prime-time-a8s-classic-bubble-17-left",
+"name": "Padilha - WSOP HR $3 000 Prime Time - A8s - Classic Bubble - 17% left"
+},
+{
 "slug": "padilha-wsop-hr-3-000-prime-time-a9o-classic-18-24-left",
 "name": "Padilha - WSOP HR $3 000 Prime Time - A9o - Classic 18% - 24% left"
+},
+{
+"slug": "padilha-wsop-hr-3-000-prime-time-j9o-classic-itm-ft",
+"name": "Padilha - WSOP HR $3 000 Prime Time - J9o - Classic ITM FT"
 },
 {
 "slug": "padilha-wsop-hr-3-000-prime-time-k5s-classic-25-36-left",
 "name": "Padilha - WSOP HR $3 000 Prime Time - K5s - Classic 25% - 36% left"
 },
 {
+"slug": "padilha-wsop-hr-3-000-prime-time-k6o-classic-itm-ft",
+"name": "Padilha - WSOP HR $3 000 Prime Time - K6o - Classic ITM FT"
+},
+{
+"slug": "padilha-wsop-hr-3-000-prime-time-kqs-classic-itm-ft",
+"name": "Padilha - WSOP HR $3 000 Prime Time - KQs - Classic ITM FT"
+},
+{
+"slug": "padilha-wsop-hr-5-250-bounty-hunters-super-hr-72o-pko-50-left",
+"name": "Padilha - WSOP HR $5 250 Bounty Hunters Super HR - 72o - PKO 50%+ left"
+},
+{
 "slug": "padilha-wsop-hr-5-250-bounty-hunters-super-hr-77-pko-18-24-left",
 "name": "Padilha - WSOP HR $5 250 Bounty Hunters Super HR - 77 - PKO 18% - 24% left"
 },
 {
+"slug": "padilha-wsop-hr-5-250-bounty-hunters-super-hr-a2s-pko-50-left",
+"name": "Padilha - WSOP HR $5 250 Bounty Hunters Super HR - A2s - PKO 50%+ left"
+},
+{
 "slug": "padilha-wsop-hr-5-250-bounty-hunters-super-hr-k9o-pko-itm-ft",
 "name": "Padilha - WSOP HR $5 250 Bounty Hunters Super HR - K9o - PKO ITM FT"
+},
+{
+"slug": "padilha-wsop-hr-5-250-fifty-stack-shr-88-classic-bubble-17-left",
+"name": "Padilha - WSOP HR $5 250 Fifty Stack SHR - 88 - Classic Bubble - 17% left"
 },
 {
 "slug": "padilha-wsop-online-250-daily-main-event-kqs-classic-itm-2-tables",
