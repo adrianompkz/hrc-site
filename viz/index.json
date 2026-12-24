@@ -132,6 +132,18 @@
 "name": "Gtavares - FT PS $106k to 1st - 55 - Classic 18% - 24% left"
 },
 {
+"slug": "gtavares-mini-phil-s-thrill-200-000-gtd-1-classic-itm-ft",
+"name": "Gtavares - Mini Phil's Thrill - $200,000 GTD - 1 - Classic ITM FT"
+},
+{
+"slug": "gtavares-mini-phil-s-thrill-200-000-gtd-3-classic-itm-ft",
+"name": "Gtavares - Mini Phil's Thrill - $200,000 GTD - 3 - Classic ITM FT"
+},
+{
+"slug": "gtavares-mini-phil-s-thrill-200-000-gtd-jts-classic-itm-ft",
+"name": "Gtavares - Mini Phil's Thrill - $200,000 GTD - JTs - Classic ITM FT"
+},
+{
 "slug": "gtavares-q5o",
 "name": "Gtavares - GGMillion$ High Rollers $10,000 - Q5o - Classic 25% - 36% left"
 },
@@ -192,8 +204,24 @@
 "name": "Gtavares - Triton $50K - AQs"
 },
 {
+"slug": "gtavares-sunday-saver-hr-1-500-hyper-aqo-classic-18-24-left",
+"name": "Gtavares - Sunday Saver HR $1,500 [Hyper] - AQo - Classic 18% - 24% left"
+},
+{
 "slug": "gtavares-venom-special-sunday-banana-500-000-gtd-classic-itm-ft-3",
 "name": "Gtavares - Venom Special Sunday Banana - $500,000 GTD - Classic ITM FT - 3"
+},
+{
+"slug": "gtavares-venom-special-sunday-banana-500-000-gtd-classic-itm-ft-ajs",
+"name": "Gtavares - Venom Special Sunday Banana - $500,000 GTD - AJo - Classic ITM FT"
+},
+{
+"slug": "gtavares-venom-special-sunday-banana-500-000-gtd-classic-itm-ft-kjs",
+"name": "Gtavares - Venom Special Sunday Banana - $500,000 GTD - KJs - Classic ITM FT"
+},
+{
+"slug": "gtavares-venom-special-sunday-banana-500-000-gtd-classic-itm-ft-kts",
+"name": "Gtavares - Venom Special Sunday Banana - $500,000 GTD - KTs - Classic ITM FT"
 },
 {
 "slug": "gtavares-wcoop-01-h-530-wcoop-kickoff-125k-gtd-aqo-classic-18-24-left",
@@ -388,8 +416,56 @@
 "name": "Hey - GGMillion$ High Rollers $10,000, $1M GTD - JJ - Classic ITM FT"
 },
 {
+"slug": "hey-ggmillion-high-rollers-10-000-2m-gtd-2-day-event-96s-classic-itm-ft",
+"name": "Hey - GGMillion$ High Rollers $10,000, $2M GTD [2-Day Event] - 96s - Classic ITM FT"
+},
+{
+"slug": "hey-ggmillion-high-rollers-10-000-2m-gtd-2-day-event-a2o-classic-itm-ft",
+"name": "Hey - GGMillion$ High Rollers $10,000, $2M GTD [2-Day Event] - A2o - Classic ITM FT"
+},
+{
+"slug": "hey-ggmillion-high-rollers-10-000-2m-gtd-2-day-event-a9s-classic-itm-ft",
+"name": "Hey - GGMillion$ High Rollers $10,000, $2M GTD [2-Day Event] - A9s - Classic ITM FT"
+},
+{
+"slug": "hey-ggmillion-high-rollers-10-000-2m-gtd-2-day-event-ajs-classic-itm-2-tables",
+"name": "Hey - GGMillion$ High Rollers $10,000, $2M GTD [2-Day Event] - AJs - Classic ITM 2 tables"
+},
+{
 "slug": "hey-ggmillion-high-rollers-10-000-2m-gtd-2-day-event-ats-classic-itm-ft",
 "name": "Hey - GGMillion$ High Rollers $10,000, $2M GTD [2-Day Event] - ATs - Classic ITM FT"
+},
+{
+"slug": "hey-ggmillion-high-rollers-10-000-2m-gtd-2-day-event-j5s-classic-itm-2-tables",
+"name": "Hey - GGMillion$ High Rollers $10,000, $2M GTD [2-Day Event] - J5s - Classic ITM 2 tables"
+},
+{
+"slug": "hey-ggmillion-high-rollers-10-000-2m-gtd-2-day-event-k7s-classic-itm-ft",
+"name": "Hey - GGMillion$ High Rollers $10,000, $2M GTD [2-Day Event] - K7s - Classic ITM FT"
+},
+{
+"slug": "hey-ggmillion-high-rollers-10-000-2m-gtd-2-day-event-kjo-classic-itm-ft",
+"name": "Hey - GGMillion$ High Rollers $10,000, $2M GTD [2-Day Event] - KJo - Classic ITM FT"
+},
+{
+"slug": "hey-ggmillion-high-rollers-10-000-2m-gtd-2-day-event-kqo-classic-itm-ft",
+"name": "Hey - GGMillion$ High Rollers $10,000, $2M GTD [2-Day Event] - KQo - Classic ITM FT"
+},
+{
+"slug": "hey-ggmillion-high-rollers-10-000-2m-gtd-2-day-event-kto-classic-itm-2-tables",
+"name": "Hey - GGMillion$ High Rollers $10,000, $2M GTD [2-Day Event] - KTo - Classic ITM 2 tables"
+},
+{
+"slug": "hey-ggmillion-high-rollers-10-000-2m-gtd-2-day-event-qjo-classic-itm-ft",
+"name": "Hey - GGMillion$ High Rollers $10,000, $2M GTD [2-Day Event] - QJo - Classic ITM FT"
+},
+{
+"slug": "hey-ggmillion-high-rollers-10-000-2m-gtd-2-day-event-t7s-classic-bubble-17-left",
+"name": "Hey - GGMillion$ High Rollers $10,000, $2M GTD [2-Day Event] - T7s - Classic Bubble - 17% left"
+},
+{
+"slug": "hey-ggmillion-high-rollers-10-000-2m-gtd-2-day-event-t9o-classic-itm-ft",
+"name": "Hey - GGMillion$ High Rollers $10,000, $2M GTD [2-Day Event] - T9o - Classic ITM FT"
 },
 {
 "slug": "hey-ggmillion-sb",
@@ -406,6 +482,10 @@
 {
 "slug": "hey-ggmillion-high-rollers-10-000-2m-gtd-t5o-classic-25-36-left",
 "name": "Hey - GGMillion$ High Rollers $10,000, $2M GTD - T5o - Classic 25% - 36% left"
+},
+{
+"slug": "hey-mini-phil-s-thrill-200-000-gtd-a6o-classic-itm-2-tables",
+"name": "Hey - Mini Phil's Thrill - $200,000 GTD - A6o - Classic ITM 2 tables"
 },
 {
 "slug": "hey-ossxl-phil-s-nosebleeds-5k-nlh-aa-classic-itm-ft",
@@ -440,8 +520,16 @@
 "name": "Hey - OSSXL Phil's Nosebleeds - $5K NLH - TT2 - Classic ITM FT"
 },
 {
+"slug": "hey-sunday-deepstack-hr-1-500-q7o-classic-itm-2-tables",
+"name": "Hey - Sunday Deepstack HR $1 500 - Q7o - Classic ITM 2 tables"
+},
+{
 "slug": "hey-sunday-high-rollers-heater-1-050-bounty-turbo-ats-pko-50-left",
 "name": "Hey - Sunday High Rollers Heater $1,050 [Bounty Turbo] - ATs - PKO 50%+ left"
+},
+{
+"slug": "hey-sunday-last-call-1-500-hyper-aks-classic-bubble-17-left",
+"name": "Hey - Sunday Last Call $1,500 [Hyper] - AKs - Classic Bubble - 17% left"
 },
 {
 "slug": "hey-wcoop-114-m-2-100-nlhe-150k-gtd-ajs-classic-itm-ft",
