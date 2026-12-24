@@ -55,6 +55,7 @@ canvas{display:block;width:100%;height:auto}
 .tip .l{padding:0 3px}.tip .sel{font-weight:bold}
 .tip .ev{padding-left:16px;white-space:nowrap}
 .nr{color:#e57373;font-size:11px}
+.nd{color:#ffb74d}
 #toast{position:fixed;left:50%;top:18px;transform:translateX(-50%);background:#c62828;color:#fff;padding:8px 16px;border-radius:6px;font:600 13px Arial,sans-serif;z-index:99;box-shadow:0 2px 8px rgba(0,0,0,.4)}
 </style>
 </head>
@@ -78,7 +79,7 @@ canvas{display:block;width:100%;height:auto}
       <div class="hist" id="hist"></div>
     </section>
   </div>
-  <p class="note">Clique numa linha para ver o range do jogador naquele nó; as setas do teclado navegam e abrem os nós. Os folds ficam implícitos, como no HRC. A visão EV mostra o EV de cada mão comparado ao fold, em % da equity da mesa, como o ícone "EVs, compared to folding". Linhas com menos de 0,01% de frequência não foram exportadas.</p>
+  <p class="note">Clique numa linha para ver o range do jogador naquele nó; as setas do teclado navegam e abrem os nós. Os folds ficam implícitos, como no HRC. A visão EV mostra o EV de cada mão comparado ao fold, em % da equity da mesa, como o ícone "EVs, compared to folding". Linhas com menos de 0,01% de frequência não foram exportadas. <span class="nd">Ação em laranja</span> = as ações dessa posição, nesse ponto, não foram rodadas diretamente. <span class="nr">⊘</span> = não rodado o suficiente.</p>
 </div>
 <div class="tip" id="tip" hidden></div><div id="toast" hidden></div>
 <div class="bfwin" id="bfw" hidden role="dialog" aria-label="Bubble factors"><div class="bfbar"><span id="bft">Bubble Factors: From Bigger 33 - 9 Left 7</span><button id="bfx" aria-label="Fechar">✕</button></div><canvas id="bfc"></canvas></div>
@@ -147,7 +148,7 @@ function mkRow(id,k,reach,nr,depth,hist,ts){
   for(let g=0;g<169;g++){const w=reach[pl][g]*v.s[g][k]/1e4;tot+=CB(g)*w;if(w>=0.5)set.add(hn(g))}
   return {id,k,reach,nr,depth,hist,ts,pl,a,lab:lab(a,nr),freq:tot/1326*100,range:compress(set),open:false,kids:null};
 }
-const hasKids=r=>D[r.id].c[r.k]>=0;const notRun=r=>D[r.id].c[r.k]===-2;
+const hasKids=r=>D[r.id].c[r.k]>=0;const notRun=r=>D[r.id].c[r.k]===-2;const indirect=r=>!!D[r.id].nd;
 function toast(m){const t=$('toast');t.textContent=m;t.hidden=false;clearTimeout(toast.h);toast.h=setTimeout(()=>t.hidden=true,2600)}
 function kids(r){
   if(r.kids)return r.kids;const v=D[r.id],r2=r.reach.slice();r2[r.pl]=r.reach[r.pl].map((x,g)=>x*v.s[g][r.k]/1e4);
@@ -157,7 +158,7 @@ function kids(r){
 function renderTree(){
   flat=[];const html=[];
   const walk=l=>{for(const r of l){flat.push(r);const i=flat.length-1,col=colors(D[r.id])[r.k];
-    html.push(`<div class="row${r===sel?' sel':''}" role="treeitem" data-i="${i}"><div class="act" style="padding-left:${4+r.depth*16}px"><span class="tw" data-t="${i}">${hasKids(r)?(r.open?'▾':'▸'):notRun(r)?'<span class="nr" title="Nó não rodado o suficiente">⊘</span>':''}</span><span class="dot" style="background:${rgb(col)}"></span><span>${r.lab}</span></div><div class="num">${r.a[0]===1?'':amtBB(r.a).toFixed(2)}</div><div>${names[r.pl]}</div><div class="${r.freq<0.05?'zero':''}">${r.freq.toFixed(1)}%, ${r.range}</div></div>`);
+    html.push(`<div class="row${r===sel?' sel':''}" role="treeitem" data-i="${i}"><div class="act" style="padding-left:${4+r.depth*16}px"><span class="tw" data-t="${i}">${hasKids(r)?(r.open?'▾':'▸'):notRun(r)?'<span class="nr" title="Nó não rodado o suficiente">⊘</span>':''}</span><span class="dot" style="background:${rgb(col)}"></span><span${indirect(r)?' class="nd" title="As ações desta posição aqui não foram rodadas diretamente: menos precisão"':''}>${r.lab}</span></div><div class="num">${r.a[0]===1?'':amtBB(r.a).toFixed(2)}</div><div>${names[r.pl]}</div><div class="${r.freq<0.05?'zero':''}">${r.freq.toFixed(1)}%, ${r.range}</div></div>`);
     if(r.open)walk(kids(r))}};
   walk(roots);$('rows').innerHTML=html.join('');
   const el=$('rows').querySelector('.sel');if(el)el.scrollIntoView({block:'nearest'});
