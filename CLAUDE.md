@@ -32,6 +32,8 @@ Responder sempre em português.
 2. `python ../hrc-scripts/fase3.py "<mão>.hrcv" <slug> "<spec>" <hero> <saida>` → `<saida>/v2/<slug>.txt` (Visualizador 2)
    e `<saida>/tr/<slug>.txt` (slim do Trainer); imprime JSON com line e spots.
    Spec termina ANTES da última ação do hero. Linha real = descrição + títulos dos spots da página do Notion (Mãos VegPool).
+   Sem o .hrcv (árvore já em `viz/`): `python ../hrc-scripts/fase3_viz.py viz/<slug>.txt <slug> "<spec>" <hero> trainer/<slug>.txt` (mesmo resultado).
+   Título sempre "Torneio - mão" (o filtro Torneio agrupa por ele), mesmo quando a página do Notion usa número + spot.
 3. Copiar o slim para `trainer/`, acrescentar a entrada no `trainer/index.json`, commit e push.
 - Slug = nome do .hrcv em minúsculas; `$`, `%`, `+` removidos; `₮` vira `t`; o resto que não for letra/número vira hífen, sem repetir.
 
