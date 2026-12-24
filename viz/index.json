@@ -816,8 +816,80 @@
 "name": "Selouan - WSOP HR $5 250 Bounty Hunters Super HR - T8s - PKO 50%+ left"
 },
 {
+"slug": "volks-1-500-sunday-hr-main-event-bounty-edition-j9o-classic-itm-multi-table",
+"name": "Volks - $1,500 Sunday HR Main Event [Bounty Edition] - J9o - PKO ITM Multi-Table"
+},
+{
+"slug": "volks-1-500-sunday-hr-main-event-bounty-edition-qjo-classic-itm-multi-table",
+"name": "Volks - $1,500 Sunday HR Main Event [Bounty Edition] - QJo - PKO ITM Multi-Table"
+},
+{
+"slug": "volks-1-500-sunday-hr-main-event-bounty-edition-qjo-classic-itm-multi-table-1",
+"name": "Volks - $1,500 Sunday HR Main Event [Bounty Edition] - QJo - Classic ITM Multi-Table 1"
+},
+{
+"slug": "volks-1-500-sunday-hr-main-event-bounty-edition-qjo-classic-itm-multi-table-2",
+"name": "Volks - $1,500 Sunday HR Main Event [Bounty Edition] - QJo - Classic ITM Multi-Table 2"
+},
+{
+"slug": "volks-2-superstar-challenge-2-day-event-a4o-classic-itm-multi-table",
+"name": "Volks - #2 Superstar Challenge [2-Day Event] - A4o - Classic ITM Multi-Table"
+},
+{
+"slug": "volks-2-superstar-challenge-2-day-event-classic-itm-2-tables-99",
+"name": "Volks - #2 Superstar Challenge [2-Day Event] - Classic ITM 2 tables - 99"
+},
+{
+"slug": "volks-2-superstar-challenge-2-day-event-classic-itm-2-tables-qts",
+"name": "Volks - #2 Superstar Challenge [2-Day Event] - Classic ITM 2 tables - QTs"
+},
+{
+"slug": "volks-2-superstar-challenge-2-day-event-classic-itm-2-tables-t8s",
+"name": "Volks - #2 Superstar Challenge [2-Day Event] - Classic ITM 2 tables - T8s"
+},
+{
+"slug": "volks-2-superstar-challenge-2-day-event-classic-itm-ft-75o",
+"name": "Volks - #2 Superstar Challenge [2-Day Event] - Classic ITM FT - 75o"
+},
+{
+"slug": "volks-2-superstar-challenge-2-day-event-classic-itm-ft-q9o",
+"name": "Volks - #2 Superstar Challenge [2-Day Event] - Classic ITM FT - Q9o"
+},
+{
+"slug": "volks-525-bounty-hunters-hr-6-max-q8s-pko-50-left",
+"name": "Volks - $525 Bounty Hunters HR [6-Max] - Q8s - PKO 50%+ left"
+},
+{
+"slug": "volks-525-sunday-heater-hr-bounty-turbo-j7s-pko-itm-ft",
+"name": "Volks - $525 Sunday HEATER HR [Bounty Turbo] - J7s - PKO ITM FT"
+},
+{
+"slug": "volks-apt-online-1-050-high-roller-nlh-ats-classic-bubble-17-left",
+"name": "Volks - APT Online $1,050 High Roller NLH - ATs - Classic Bubble - 17% left"
+},
+{
+"slug": "volks-apt-online-1-050-sunday-high-roller-ats-classic-itm-2-tables",
+"name": "Volks - APT Online $1,050 Sunday High Roller - ATs - Classic ITM 2 tables"
+},
+{
+"slug": "volks-apt-online-600-sunday-6-max-challenge-hr-tt-classic-37-49-left",
+"name": "Volks - APT Online $600 Sunday 6-Max Challenge HR - TT - Classic 37% - 49% left"
+},
+{
+"slug": "volks-apt-online-high-roller-2-day-event-ato-classic-itm-multi-table",
+"name": "Volks - APT Online High Roller [2-Day Event] - ATo - Classic ITM Multi-Table"
+},
+{
+"slug": "volks-bounty-hunters-super-high-roller-5-250-54s-pko-50-left",
+"name": "Volks - Bounty Hunters Super High Roller $5,250 - 54s - PKO 50%+ left"
+},
+{
 "slug": "volks-ggmillion-high-rollers-10-000-2m-gtd-44-classic-18-24-left-2",
 "name": "Volks -  GGMillion$ High Rollers $10 000 $2M GTD - 44 - Classic 18% - 24% left 2"
+},
+{
+"slug": "volks-ggmillion-high-rollers-10-000-2m-gtd-a3s-classic-itm-multi-table",
+"name": "Volks - GGMillion$ High Rollers $10 000 $2M GTD - A3s - Classic ITM Multi-Table"
 },
 {
 "slug": "volks-ggmillion-high-rollers-10-000-2m-gtd-a4s-classic-itm-2-tables",
@@ -836,8 +908,40 @@
 "name": "Volks -  GGMillion$ High Rollers $10 000 $2M GTD - AQo - Classic 18% - 24% left 2"
 },
 {
+"slug": "volks-ggmillion-high-rollers-10-000-2m-gtd-kqo-classic-itm-multi-table",
+"name": "Volks - GGMillion$ High Rollers $10 000 $2M GTD - KQo - Classic ITM Multi-Table"
+},
+{
+"slug": "volks-ggmillion-high-rollers-10-000-2m-gtd-t9s-classic-itm-multi-table",
+"name": "Volks - GGMillion$ High Rollers $10 000 $2M GTD - T9s - Classic ITM Multi-Table"
+},
+{
 "slug": "volks-gopc-103-h-t1-050-global-turbo-championship-kk-classic-bubble-17-left",
 "name": "Volks -  GOPC #103-H ₮1,050 Global Turbo Championship - KK - Classic Bubble - 17% left"
+},
+{
+"slug": "volks-gopc-49-t5-200-high-roller-8-max-championship-ajs-classic-itm-2-tables",
+"name": "Volks - GOPC #49 ₮5,200 High Roller 8-Max Championship - AJs - Classic ITM 2 tables"
+},
+{
+"slug": "volks-gopc-49-t5-200-high-roller-8-max-championship-j7o-classic-itm-multi-table",
+"name": "Volks - GOPC #49 ₮5,200 High Roller 8-Max Championship - J7o - Classic ITM Multi-Table"
+},
+{
+"slug": "volks-gopc-49-t5-200-high-roller-8-max-championship-k4s-classic-itm-ft",
+"name": "Volks - GOPC #49 ₮5,200 High Roller 8-Max Championship - K4s - Classic ITM FT"
+},
+{
+"slug": "volks-monday-hr-nlh-7-max-1-500-73o-classic-bubble-17-left",
+"name": "Volks - Monday HR NLH 7-Max $1,500 - 73o - Classic Bubble - 17% left"
+},
+{
+"slug": "volks-monday-hr-nlh-7-max-1-500-j7o-classic-itm-ft",
+"name": "Volks - Monday HR NLH 7-Max $1,500 - J7o - Classic ITM FT"
+},
+{
+"slug": "volks-wsop-hr-1-050-sunday-heater-hr-bounty-turbo-ajo-pko-itm-ft",
+"name": "Volks - WSOP HR $1 050 Sunday Heater HR Bounty Turbo - AJo - PKO ITM FT"
 },
 {
 "slug": "volks-wsop-hr-1-500-monday-deepstack-hr-66-classic-itm-2-tables",
