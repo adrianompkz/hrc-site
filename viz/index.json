@@ -832,6 +832,14 @@
 "name": "Volks - $1,500 Sunday HR Main Event [Bounty Edition] - QJo - Classic ITM Multi-Table 2"
 },
 {
+"slug": "volks-10-golden-imperial-hr-bounty-5m-gtd-2-day-event-classic-itm-ft-77",
+"name": "Volks - #10 Golden Imperial HR Bounty, ¥5M GTD [2-Day Event] - PKO ITM FT - 77"
+},
+{
+"slug": "volks-10-golden-imperial-hr-bounty-5m-gtd-2-day-event-classic-itm-ft-a8s",
+"name": "Volks - #10 Golden Imperial HR Bounty, ¥5M GTD [2-Day Event] - PKO ITM FT - A8s"
+},
+{
 "slug": "volks-2-superstar-challenge-2-day-event-a4o-classic-itm-multi-table",
 "name": "Volks - #2 Superstar Challenge [2-Day Event] - A4o - Classic ITM Multi-Table"
 },
@@ -848,12 +856,28 @@
 "name": "Volks - #2 Superstar Challenge [2-Day Event] - Classic ITM 2 tables - T8s"
 },
 {
+"slug": "volks-2-superstar-challenge-2-day-event-classic-itm-ft-66",
+"name": "Volks - #2 Superstar Challenge [2-Day Event] - Classic ITM FT - 66"
+},
+{
 "slug": "volks-2-superstar-challenge-2-day-event-classic-itm-ft-75o",
 "name": "Volks - #2 Superstar Challenge [2-Day Event] - Classic ITM FT - 75o"
 },
 {
+"slug": "volks-2-superstar-challenge-2-day-event-classic-itm-ft-a6s",
+"name": "Volks - #2 Superstar Challenge [2-Day Event] - Classic ITM FT - A6s"
+},
+{
 "slug": "volks-2-superstar-challenge-2-day-event-classic-itm-ft-q9o",
 "name": "Volks - #2 Superstar Challenge [2-Day Event] - Classic ITM FT - Q9o"
+},
+{
+"slug": "volks-2-superstar-challenge-2-day-event-classic-itm-ft-qjs",
+"name": "Volks - #2 Superstar Challenge [2-Day Event] - Classic ITM FT - QJs"
+},
+{
+"slug": "volks-2-superstar-challenge-2-day-event-classic-itm-ft-qq",
+"name": "Volks - #2 Superstar Challenge [2-Day Event] - Classic ITM FT - QQ"
 },
 {
 "slug": "volks-525-bounty-hunters-hr-6-max-q8s-pko-50-left",
@@ -864,12 +888,24 @@
 "name": "Volks - $525 Sunday HEATER HR [Bounty Turbo] - J7s - PKO ITM FT"
 },
 {
+"slug": "volks-525-sunday-heater-hr-bounty-turbo-k5o-pko-18-24-left",
+"name": "Volks - $525 Sunday HEATER HR [Bounty Turbo] - K5o - PKO 18% - 24% left"
+},
+{
+"slug": "volks-apt-online-1-050-high-roller-nlh-aqs-classic-37-49-left",
+"name": "Volks - APT Online $1,050 High Roller NLH - AQs - Classic 37% - 49% left"
+},
+{
 "slug": "volks-apt-online-1-050-high-roller-nlh-ats-classic-bubble-17-left",
 "name": "Volks - APT Online $1,050 High Roller NLH - ATs - Classic Bubble - 17% left"
 },
 {
 "slug": "volks-apt-online-1-050-sunday-high-roller-ats-classic-itm-2-tables",
 "name": "Volks - APT Online $1,050 Sunday High Roller - ATs - Classic ITM 2 tables"
+},
+{
+"slug": "volks-apt-online-600-sunday-6-max-challenge-hr-a3s-classic-37-49-left",
+"name": "Volks - APT Online $600 Sunday 6-Max Challenge HR - A3s - Classic 37% - 49% left"
 },
 {
 "slug": "volks-apt-online-600-sunday-6-max-challenge-hr-tt-classic-37-49-left",
@@ -884,8 +920,32 @@
 "name": "Volks - Bounty Hunters Super High Roller $5,250 - 54s - PKO 50%+ left"
 },
 {
+"slug": "volks-bounty-hunters-super-high-roller-5-250-a7o-pko-50-left",
+"name": "Volks - Bounty Hunters Super High Roller $5,250 - A7o - PKO 50%+ left"
+},
+{
+"slug": "volks-bounty-hunters-super-high-roller-5-250-k9s-classic-37-49-left",
+"name": "Volks - Bounty Hunters Super High Roller $5,250 - K9s - PKO 37% - 49% left"
+},
+{
+"slug": "volks-ggmasters-high-rollers-1-050-750k-gtd-aqo-classic-18-24-left",
+"name": "Volks - GGMasters High Rollers $1 050 $750K GTD - AQo - Classic 18% - 24% left"
+},
+{
+"slug": "volks-ggmillion-high-rollers-10-000-2m-gtd-2-day-event-33-classic-37-49-left",
+"name": "Volks - GGMillion$ High Rollers $10,000, $2M GTD [2-Day Event] - 33 - Classic 37% - 49% left"
+},
+{
+"slug": "volks-ggmillion-high-rollers-10-000-2m-gtd-2-day-event-kqo-classic-37-49-left",
+"name": "Volks - GGMillion$ High Rollers $10,000, $2M GTD [2-Day Event] - KQo - Classic 37% - 49% left"
+},
+{
 "slug": "volks-ggmillion-high-rollers-10-000-2m-gtd-44-classic-18-24-left-2",
 "name": "Volks -  GGMillion$ High Rollers $10 000 $2M GTD - 44 - Classic 18% - 24% left 2"
+},
+{
+"slug": "volks-ggmillion-high-rollers-10-000-2m-gtd-44-classic-25-36-left",
+"name": "Volks - GGMillion$ High Rollers $10 000 $2M GTD - 44 - Classic 25% - 36% left"
 },
 {
 "slug": "volks-ggmillion-high-rollers-10-000-2m-gtd-a3s-classic-itm-multi-table",
@@ -900,12 +960,20 @@
 "name": "Volks -  GGMillion$ High Rollers $10 000 $2M GTD - A6o - Classic ITM Multi-Table"
 },
 {
+"slug": "volks-ggmillion-high-rollers-10-000-2m-gtd-aa-classic-18-24-left",
+"name": "Volks - GGMillion$ High Rollers $10 000 $2M GTD - AA - Classic 18% - 24% left"
+},
+{
 "slug": "volks-ggmillion-high-rollers-10-000-2m-gtd-aqo-classic-18-24-left",
 "name": "Volks -  GGMillion$ High Rollers $10 000 $2M GTD - AQo - Classic 18% - 24% left"
 },
 {
 "slug": "volks-ggmillion-high-rollers-10-000-2m-gtd-aqo-classic-18-24-left-2",
 "name": "Volks -  GGMillion$ High Rollers $10 000 $2M GTD - AQo - Classic 18% - 24% left 2"
+},
+{
+"slug": "volks-ggmillion-high-rollers-10-000-2m-gtd-k3o-classic-18-24-left",
+"name": "Volks - GGMillion$ High Rollers $10 000 $2M GTD - K3o - Classic 18% - 24% left"
 },
 {
 "slug": "volks-ggmillion-high-rollers-10-000-2m-gtd-kqo-classic-itm-multi-table",
@@ -932,12 +1000,24 @@
 "name": "Volks - GOPC #49 ₮5,200 High Roller 8-Max Championship - K4s - Classic ITM FT"
 },
 {
+"slug": "volks-gopc-side-1-050-powerjm-hr-pko-74o-pko-50-left",
+"name": "Volks - GOPC Side $1 050 POWERJM HR PKO - 74o - PKO 50%+ left"
+},
+{
 "slug": "volks-monday-hr-nlh-7-max-1-500-73o-classic-bubble-17-left",
 "name": "Volks - Monday HR NLH 7-Max $1,500 - 73o - Classic Bubble - 17% left"
 },
 {
 "slug": "volks-monday-hr-nlh-7-max-1-500-j7o-classic-itm-ft",
 "name": "Volks - Monday HR NLH 7-Max $1,500 - J7o - Classic ITM FT"
+},
+{
+"slug": "volks-monday-hr-nlh-7-max-1-500-qjs-classic-25-36-left",
+"name": "Volks - Monday HR NLH 7-Max $1,500 - QJs - Classic 25% - 36% left"
+},
+{
+"slug": "volks-phil-s-thrill-t8s-classic-25-36-left",
+"name": "Volks - Phil's Thrill - T8s - Classic 25% - 36% left"
 },
 {
 "slug": "volks-wsop-hr-1-050-sunday-heater-hr-bounty-turbo-ajo-pko-itm-ft",
@@ -1258,6 +1338,14 @@
 {
 "slug": "volks-wsop-hr-3-000-prime-time-k5o-2-classic-itm-ft",
 "name": "Volks - WSOP HR $3,000 Prime Time - K5o 2 - Classic ITM FT"
+},
+{
+"slug": "volks-wsop-hr-3-000-primetime-a2o-classic-18-24-left",
+"name": "Volks - WSOP HR $3 000 PrimeTime - A2o - Classic 18% - 24% left"
+},
+{
+"slug": "volks-wsop-hr-3-000-primetime-a2s-classic-18-24-left",
+"name": "Volks - WSOP HR $3 000 PrimeTime - A2s - Classic 18% - 24% left"
 },
 {
 "slug": "volks-wsop-hr-5-250-bounty-hunters-super-hr-55-pko-itm-ft",
