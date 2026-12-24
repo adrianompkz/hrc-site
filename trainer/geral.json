@@ -348,9 +348,6 @@
 "gtavares-mini-phil-s-thrill-200-000-gtd-1-classic-itm-ft":[{"p":"HJ","t":"HERO HJ open","spec":"","cat":"RFI"},{"p":"BB","t":"HERO BB vs HJ open all-in","spec":"HJ R13.88","cat":"vs Open"}],
 "gtavares-mini-phil-s-thrill-200-000-gtd-3-classic-itm-ft":[{"p":"SB","t":"HERO SB open","spec":"","cat":"RFI"},{"p":"BB","t":"HERO BB vs SB open 3bb","spec":"SB R3","cat":"vs Open"},{"p":"BB","t":"HERO BB vs SB open all-in","spec":"SB R23.615","cat":"vs Open"}],
 "gtavares-mini-phil-s-thrill-200-000-gtd-jts-classic-itm-ft":[{"p":"UTG","t":"HERO UTG open","spec":"","cat":"RFI"},{"p":"EP","t":"HERO EP vs UTG open 2bb","spec":"UTG R2","cat":"vs Open"},{"p":"EP","t":"HERO EP vs UTG open all-in","spec":"UTG R8.53","cat":"vs Open"}],
-<<<<<<< HEAD
-"gtavares-sunday-saver-hr-1-500-hyper-aqo-classic-18-24-left":[{"p":"BU","t":"HERO BU open","spec":"","cat":"RFI"},{"p":"BB","t":"HERO BB vs BU open all-in","spec":"BU R20.7","cat":"vs Open"}]
-=======
 "gtavares-sunday-saver-hr-1-500-hyper-aqo-classic-18-24-left":[{"p":"BU","t":"HERO BU open","spec":"","cat":"RFI"},{"p":"BB","t":"HERO BB vs BU open all-in","spec":"BU R20.7","cat":"vs Open"}],
 "ggmillion-14-10-2026-classic-itm-ft-5":[{"p":"MP","t":"HERO MP open","spec":"","cat":"RFI"},{"p":"CO","t":"HERO CO vs MP open all-in","spec":"MP R25.4261","cat":"vs Open"}],
 "ggmillion-14-10-2026-classic-itm-ft-6":[{"p":"HJ","t":"HERO HJ open","spec":"","cat":"RFI"},{"p":"CO","t":"HERO CO vs HJ open 2bb","spec":"HJ R2","cat":"vs Open"},{"p":"CO","t":"HERO CO vs HJ open all-in","spec":"HJ R14.455","cat":"vs Open"}],
@@ -370,5 +367,4 @@
 "ggmillion-classic-itm-ft-6":[{"p":"UTG","t":"HERO UTG open","spec":"","cat":"RFI"},{"p":"CO","t":"HERO CO vs UTG open 2bb","spec":"UTG R2","cat":"vs Open"},{"p":"UTG","t":"HERO UTG vs CO 3bet all-in","spec":"UTG R2,CO R21.3707","cat":"vs 3bet"}],
 "ggmillion-classic-itm-ft-7":[{"p":"MP","t":"HERO MP open","spec":"","cat":"RFI"},{"p":"BU","t":"HERO BU vs MP open 2bb","spec":"MP R2","cat":"vs Open"},{"p":"SB","t":"HERO SB vs BU 3bet 5,5bb","spec":"MP R2,BU R5.5","cat":"vs 3bet"},{"p":"BB","t":"HERO BB vs SB 4bet 12,94bb","spec":"MP R2,BU R5.5,SB R12.9375","cat":"vs 4bet"},{"p":"MP","t":"HERO MP vs SB 4bet 12,94bb","spec":"MP R2,BU R5.5,SB R12.9375","cat":"vs 4bet"},{"p":"BU","t":"HERO BU vs SB 4bet 12,94bb","spec":"MP R2,BU R5.5,SB R12.9375","cat":"vs 4bet"}],
 "piv-17-20-000-nl-hold-em-classic-bubble-17-left":[{"p":"BU","t":"HERO BU open","spec":"","cat":"RFI"},{"p":"SB","t":"HERO SB vs BU open 2bb","spec":"BU R2","cat":"vs Open"}]
->>>>>>> 7ec1a95 (Fase 2B: GGMillion$ e Piv #17 (18 mãos), modo Geral das 40 novas)
 }
