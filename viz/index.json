@@ -76,6 +76,22 @@
 "name": "GabRonchi - Daily Classic $10 - AJo"
 },
 {
+"slug": "ggmillion-14-10-2026-classic-itm-ft-2",
+"name": "GGMillion$ 14.10.2026 - Classic ITM FT - 2"
+},
+{
+"slug": "ggmillion-14-10-2026-classic-itm-ft-3",
+"name": "GGMillion$ 14.10.2026 - Classic ITM FT - 3"
+},
+{
+"slug": "ggmillion-14-10-2026-classic-itm-ft-4",
+"name": "GGMillion$ 14.10.2026 - Classic ITM FT - 4"
+},
+{
+"slug": "ggmillion-14-10-classic-itm-ft-1",
+"name": "GGMillion$ 14.10.2026 - Classic ITM FT - 1"
+},
+{
 "slug": "gtavares-29-25-000-high-roller-nlh-championship-a8s-classic-bubble-17-left",
 "name": "Gtavares - #29 $25,000 High Roller NLH Championship - A8s - Classic Bubble - 17% left"
 },
@@ -174,6 +190,10 @@
 {
 "slug": "gtavares-aqs",
 "name": "Gtavares - Triton $50K - AQs"
+},
+{
+"slug": "gtavares-venom-special-sunday-banana-500-000-gtd-classic-itm-ft-3",
+"name": "Gtavares - Venom Special Sunday Banana - $500,000 GTD - Classic ITM FT - 3"
 },
 {
 "slug": "gtavares-wcoop-01-h-530-wcoop-kickoff-125k-gtd-aqo-classic-18-24-left",
@@ -304,6 +324,10 @@
 "name": "Gtavares - WSOP Paradise - 7 Left"
 },
 {
+"slug": "hey-1050-pko-ps-a7s-pko-itm-ft",
+"name": "Hey - $1050 PKO PS - A7s - PKO ITM FT"
+},
+{
 "slug": "hey-2-500-tuesday-takedown-bounty-77-pko-itm-ft",
 "name": "Hey - $2 500 Tuesday Takedown [Bounty] - 77 - PKO ITM FT"
 },
@@ -362,6 +386,10 @@
 {
 "slug": "hey-ggmillion-high-rollers-10-000-1m-gtd-jj-classic-itm-ft",
 "name": "Hey - GGMillion$ High Rollers $10,000, $1M GTD - JJ - Classic ITM FT"
+},
+{
+"slug": "hey-ggmillion-high-rollers-10-000-2m-gtd-2-day-event-ats-classic-itm-ft",
+"name": "Hey - GGMillion$ High Rollers $10,000, $2M GTD [2-Day Event] - ATs - Classic ITM FT"
 },
 {
 "slug": "hey-ggmillion-sb",
@@ -476,8 +504,16 @@
 "name": "Padilha - Euro High Roller - $150,000 GTD - ATs - Classic 18% - 24% left"
 },
 {
+"slug": "padilha-ggmillion-high-rollers-10-000-2m-gtd-2-day-event-a8o-classic-37-49-left",
+"name": "Padilha - GGMillion$ High Rollers $10,000, $2M GTD [2-Day Event] - A8o - Classic 37% - 49% left"
+},
+{
 "slug": "padilha-phil-s-thrill-venom-special-qto-classic-bubble-17-left",
 "name": "Padilha - Phil's Thrill Venom Special - QTo - Classic Bubble - 17% left"
+},
+{
+"slug": "padilha-sunday-deepstack-hr-1-500-99-classic-37-49-left",
+"name": "Padilha - Sunday Deepstack HR $1 500 - 99 - Classic 37% - 49% left"
 },
 {
 "slug": "padilha-sunday-high-rollers-main-event-1-500-300k-gtd-76o-classic-itm-ft",
@@ -496,12 +532,28 @@
 "name": "Padilha - Triton Mystery - 2 - Classic Bubble - 17% left"
 },
 {
+"slug": "padilha-venom-special-100-000-gtd-86s-classic-18-24-left",
+"name": "Padilha - Venom Special - $100,000 GTD - 86s - Classic 18% - 24% left"
+},
+{
+"slug": "padilha-venom-special-100-000-gtd-k7s-classic-18-24-left",
+"name": "Padilha - Venom Special - $100,000 GTD - K7s - Classic 18% - 24% left"
+},
+{
 "slug": "padilha-wcoop-85-h-5-200-nlhe-super-tuesday-high-roller-88-classic-18-24-left",
 "name": "Padilha - WCOOP 85-H $5,200 NLHE [Super Tuesday High Roller] - 88 - Classic 18% - 24% left"
 },
 {
 "slug": "padilha-wcoop-85-h-5-200-nlhe-super-tuesday-high-roller-q5o-classic-itm-ft",
 "name": "Padilha - WCOOP 85-H $5,200 NLHE [Super Tuesday High Roller] - Q5o - Classic ITM FT"
+},
+{
+"slug": "padilha-wsop-hr-3-000-prime-time-a9o-classic-18-24-left",
+"name": "Padilha - WSOP HR $3 000 Prime Time - A9o - Classic 18% - 24% left"
+},
+{
+"slug": "padilha-wsop-hr-3-000-prime-time-k5s-classic-25-36-left",
+"name": "Padilha - WSOP HR $3 000 Prime Time - K5s - Classic 25% - 36% left"
 },
 {
 "slug": "padilha-wsop-hr-5-250-bounty-hunters-super-hr-77-pko-18-24-left",
@@ -518,6 +570,22 @@
 {
 "slug": "piv-10-000-super-monday-super-hr-7-max-500k-gtd-88-classic-bubble-17-left",
 "name": "Piv -  $10,000 Super Monday Super HR [7-Max], $500K GTD - 88 - Classic Bubble - 17% left"
+},
+{
+"slug": "piv-2-500-express-to-30k-super-pass-750k-gtd-final-j5o-classic-25-36-left",
+"name": "Piv - $2,500 EXPRESS to $30K Super Pass - $750K GTD [Final] - J5o - Classic 25% - 36% left"
+},
+{
+"slug": "piv-2-500-express-to-30k-super-pass-750k-gtd-final-tt-classic-37-49-left",
+"name": "Piv - $2,500 EXPRESS to $30K Super Pass - $750K GTD [Final] - TT - Classic 37% - 49% left"
+},
+{
+"slug": "piv-20-apt-online-main-event-5m-gtd-aks-classic-37-49-left",
+"name": "Piv - #20 APT Online Main Event, $5M GTD - AKs - Classic 37% - 49% left"
+},
+{
+"slug": "piv-20-apt-online-main-event-5m-gtd-day-1-kjo-classic-37-49-left",
+"name": "Piv - #20 APT Online Main Event, $5M GTD [Day 1] - KJo - Classic 37% - 49% left"
 },
 {
 "slug": "piv-630-ossxl-322-150-000-gtd-high-roller-k8o-classic-itm-ft",
@@ -612,6 +680,10 @@
 "name": "Piv - $10,000 Caribbean COLOSSUS NLH 49 Left - SB vs CO - shape 0.9"
 },
 {
+"slug": "piv-ggmillion-high-rollers-10-000-2m-gtd-2-day-event-44-classic-itm-ft",
+"name": "Piv - GGMillion$ High Rollers $10,000, $2M GTD [2-Day Event] - 44 - Classic ITM FT"
+},
+{
 "slug": "piv-gopc-237-h-t2-100-global-championship-kqo-classic-bubble-17-left",
 "name": "Piv - GOPC #237-H ₮2,100 Global Championship - KQo - Classic Bubble - 17% left"
 },
@@ -630,6 +702,10 @@
 {
 "slug": "piv-ossxl-219-mini-phil-s-thrill-250-000-gtd-a2s-classic-itm-ft",
 "name": "Piv - OSSXL #219 Mini Phil's Thrill - $250,000 GTD - A2s - Classic ITM FT"
+},
+{
+"slug": "piv-phil-thrill-kk-classic-18-24-left",
+"name": "Piv - Phil's Thrill - KK - Classic 18% - 24% left"
 },
 {
 "slug": "piv-run-up-104-150-000-gtd-highroller-k2s-classic-itm-2-tables",
