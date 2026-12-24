@@ -37,7 +37,7 @@ select{background:#35373b;border:1px solid #5d6066;border-radius:6px;padding:7px
   <h1>Pre-Flop Trainer - Veg Pool</h1>
   <label>Jogador <select id="fPl"></select></label>
   <span class="mhw"><button class="hlp mh" id="ghlp" aria-label="Sobre os modos de jogo">?</button><div class="hlpb mhb" id="ghlpb" hidden><b>Modos de jogo</b><br><b class="hm">Spot do Hero:</b> só os spots que geraram a dúvida, na visão do hero.<br><b class="hm">Geral:</b> todos os spots rodados diretamente no HRC, do hero e dos vilões. Você joga na posição de quem decide. Não tem o sorteio Mão do Hero.</div><label>Modo <select id="fGm"><option value="hero" selected>Spot do Hero</option><option value="geral">Geral</option></select></label></span>
-  <span class="mhw"><button class="hlp mh" id="mhlp" aria-label="Sobre os modos de sorteio">?</button><div class="hlpb mhb" id="mhlpb" hidden><b>Sorteio</b><br><b class="hm">Mão do Hero:</b> a mão real do jogador, só no spot em que ele teve dúvida.<br><b class="hm">VPIP + Close to Bottom:</b> qualquer mão que o HRC joga em algum % (fold &lt;97%), mais as mãos da borda do range.<br><b class="hm">Close to Bottom:</b> só as mãos da borda — as mistas com fold (3–97%), as que jogam 100% e estão a até 2 casas de kicker de uma que já não joga 100%, e as que foldam 100% e estão a até 2 casas de uma que joga. Se só AA joga, aparecem apenas AKs, AKo, KK e QQ.<br><b class="hm">Aleatória:</b> qualquer mão do range que chega ao spot.</div><label>Sorteio <select id="fMode"></select></label></span>
+  <span class="mhw"><button class="hlp mh" id="mhlp" aria-label="Sobre os modos de sorteio">?</button><div class="hlpb mhb" id="mhlpb" hidden><b>Sorteio</b><br><b class="hm">Mão do Hero:</b> a mão real do jogador, só no spot em que ele teve dúvida.<br><b class="hm">VPIP + Close to Bottom:</b> qualquer mão que o HRC joga em algum % (fold &lt;97%), mais as mãos da borda do range.<br><b class="hm">Close to Bottom:</b> só as mãos da borda — as mistas com fold (3–97%), as que jogam 100% e estão a até 2 casas de kicker de uma que já não joga 100%, e as que foldam 100% e estão a até 2 casas de uma que joga. Se o VPIP do spot é menor que 30%, o limite é 1 casa. Se só AA joga, aparecem apenas AKs, AKo, KK e QQ.<br><b class="hm">Aleatória:</b> qualquer mão do range que chega ao spot.</div><label>Sorteio <select id="fMode"></select></label></span>
   <label>Tipo <select id="fTy"><option value="*">Todos</option><option value="Classic">Classic</option><option value="PKO">PKO</option></select></label>
   <details class="mom" id="fMom"><summary id="momSum">Momento: todos</summary><div id="momList"></div></details>
   <details class="mom mf" id="fMore"><summary id="moreSum">Mais filtros</summary><div class="mfp"><input type="search" id="fTs" placeholder="Pesquisar torneio…" aria-label="Pesquisar torneio" autocomplete="off"><label>Torneio <select id="fTn"></select></label><label>Posição <select id="fPos"></select></label><label>Posição vilão <select id="fVil"></select></label><label>Spot <select id="fSp"></select></label></div></details>
@@ -269,13 +269,14 @@ function pickHand(v,reach,mode){
   for(let g=0;g<169;g++){if(reach[g]<0.03)continue;cand.push({g,w:reach[g]*CB(g)})}
   if((mode==='edge'||mode==='vpip')&&fi>=0){
     const ok=g=>reach[g]>=0.03,ff=g=>v.s[g][fi]/1e4;
-    const nb=g=>{   // vizinhos de kicker a 1 e 2 casas
-      const r=Math.floor(g/13),c=g%13,o=[];for(const d of [1,2]){if(r===c){if(r+d<13)o.push((r+d)*14);if(r-d>=0)o.push((r-d)*14)}
+    const tw=cand.reduce((t,c)=>t+c.w,0),vp=cand.reduce((t,c)=>t+c.w*(1-ff(c.g)),0)/tw,ds=vp<0.30?[1]:[1,2];   // VPIP do spot < 30% = range curto: 1 casa; senão 2
+    const nb=g=>{   // vizinhos de kicker até o limite de casas
+      const r=Math.floor(g/13),c=g%13,o=[];for(const d of ds){if(r===c){if(r+d<13)o.push((r+d)*14);if(r-d>=0)o.push((r-d)*14)}
       else{const hi=Math.max(r,c),lo=Math.min(r,c),su=r>c,id=(h,l)=>su?h*13+l:l*13+h;if(lo+d<hi)o.push(id(hi,lo+d));if(lo-d>=0)o.push(id(hi,lo-d))}}
       return o.filter(ok)};
     const keep=cand.filter(c=>{const f=ff(c.g);
       if(f>0.03&&f<0.97)return true;                                   // mix com fold
-      if(f<=0.03)return nb(c.g).some(n=>ff(n)>0.03);                   // últimas mãos puro VPIP (a até 2 casas de uma que não é)
+      if(f<=0.03)return nb(c.g).some(n=>ff(n)>0.03);                   // últimas mãos puro VPIP (perto de uma que não é)
       return nb(c.g).some(n=>ff(n)<0.995)});
     if(mode==='vpip')cand.forEach(c=>{if(ff(c.g)<0.97&&!keep.includes(c))keep.push(c)});                           // modo vpip: entra tudo que joga
     const played=cand.filter(c=>ff(c.g)<0.9).map(c=>c.g);

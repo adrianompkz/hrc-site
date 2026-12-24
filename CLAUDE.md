@@ -45,7 +45,7 @@ Responder sempre em português.
 - Mão do Hero só sorteia mão conhecida e jogada pelo próprio hero: ficam fora `hh` "-", player "Outro" e entradas com `"alheia":1` (mão de outro jogador, ex. mãos de stream do Gtavares). Nos outros sorteios entram normalmente.
 - Modos de jogo (24/12/2026): **Spot do Hero** (padrão) = só os spots da dúvida (`main`), com os 4 sorteios; **Geral** = todos os spots
   rodados diretamente, do hero e dos vilões (quem decide senta no lugar do hero), sem o sorteio Mão do Hero.
-- Sorteios: Mão do Hero (padrão), VPIP + Close to Bottom, Close to Bottom, Aleatória do range. Close to Bottom = até 2 casas de kicker de cada lado da borda (era 1). Se só AA joga: apenas AKs, AKo, KK e QQ.
+- Sorteios: Mão do Hero (padrão), VPIP + Close to Bottom, Close to Bottom, Aleatória do range. Close to Bottom = até 2 casas de kicker de cada lado da borda; 1 casa se o VPIP do spot (não-fold do range que chega) for < 30%. Se só AA joga: apenas AKs, AKo, KK e QQ.
 - Detalhes completos (layout, PKO, Avg Stack, reações dos vilões): doc `claude/trainer-preflop.md` do projeto "HH de mãos" no claude.ai.
 
 ## Pendências (16/12/2026)
