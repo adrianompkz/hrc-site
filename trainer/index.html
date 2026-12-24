@@ -247,8 +247,10 @@ function fillTn(){const old=$('fTn').value||'*',c={};IDX.forEach(h=>{const t=tnO
   $('fTn').innerHTML=`<option value="*">${$('fTs').value.trim()?`Todos (${ts.length})`:'Todos'}</option>`+ts.map(t=>`<option value="${esc(t)}">${esc(t)} (${c[t]})</option>`).join('');
   $('fTn').value=c[old]?old:'*'}
 const okH=(h,pl)=>tsOk(tnOf(h))&&(!$('fTn').value||$('fTn').value==='*'||tnOf(h)===$('fTn').value)&&(pl==='*'||h.player===pl)&&($('fTy').value==='*'||tyOf(h)===$('fTy').value)&&(!moms().length||moms().includes(h.mom))&&($('fPos').value==='*'||!$('fPos').value||h.hero===$('fPos').value);
+// Mão do Hero: só mão conhecida e jogada pelo próprio hero (fora: hh "-", player "Outro" e alheia:1 = mão de outro jogador, ex. stream)
+const mhOk=h=>/^[2-9TJQKA]{2}[so]?$/.test(h.hh||'')&&h.player!=='Outro'&&!h.alheia;
 function pool(){const pl=$('fPl').value,c=$('fSp').value,hm=$('fMode').value==='hero',out=[];
-  IDX.forEach(h=>{if(!okH(h,pl))return;h.spots.forEach((s,i)=>{if(hm&&h.main!=null&&!(Array.isArray(h.main)?h.main:[h.main]).includes(i))return;if(!okS(h,s))return;if(c==='*'||s.cat===c)out.push([h,s])})});return out}
+  IDX.forEach(h=>{if(!okH(h,pl)||(hm&&!mhOk(h)))return;h.spots.forEach((s,i)=>{if(hm&&h.main!=null&&!(Array.isArray(h.main)?h.main:[h.main]).includes(i))return;if(!okS(h,s))return;if(c==='*'||s.cat===c)out.push([h,s])})});return out}
 function fillSpots(){const pl=$('fPl').value,old=$('fSp').value||'*',n=c=>IDX.filter(h=>okH(h,pl)).reduce((t,h)=>t+h.spots.filter(s=>okS(h,s)&&(c==='*'||s.cat===c)).length,0);
   $('fSp').innerHTML=`<option value="*">Any (${n('*')})</option>`+CATS.map(c=>`<option value="${c}"${n(c)?'':' disabled'}>${c} (${n(c)})</option>`).join('');
   $('fSp').value=[...$('fSp').options].some(o=>o.value===old&&!o.disabled)?old:'*'}
@@ -282,7 +284,7 @@ function show(){answered=false;view='s';draw();if(cur.k!=null)answer(cur.k,true)
 function prevHand(){if(HI>0){HI--;cur=HIST[HI];show()}}
 async function next(){
   if(HI<HIST.length-1){HI++;cur=HIST[HI];show();return}
-  const mode=$('fMode').value;let P=pool();if(!P.length){clearUI();$('ctx').textContent='Nenhum spot com esse filtro.';return}
+  const mode=$('fMode').value;let P=pool();if(!P.length){clearUI();$('ctx').textContent=mode==='hero'?'Nenhuma mão do hero nesse filtro. Troque o Sorteio para ver os outros spots.':'Nenhum spot com esse filtro.';return}
   P=P.sort(()=>Math.random()-.5);if(P.length>1&&last)P.sort((a,b)=>(a[1]===last)-(b[1]===last));
   for(const [h,s] of P){
     let T;try{T=await getHand(h)}catch(e){continue}
