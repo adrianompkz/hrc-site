@@ -156,18 +156,6 @@
 "name": "From Gtavares - OSSXL Phil's Nosebleeds - $5K NLH - 88 - Classic ITM FT"
 },
 {
-"slug": "from-hey-ggmasters-bu",
-"name": "From Hey - GGMasters - BU"
-},
-{
-"slug": "from-hey-ggmasters-co",
-"name": "From Hey - GGMasters - CO"
-},
-{
-"slug": "from-hey-ggmasters-utg",
-"name": "From Hey - GGMasters - UTG"
-},
-{
 "slug": "from-padilha-5-250-bounty-hunters-super-high-roller-a9o-pko-itm-ft",
 "name": "From Padilha - $5,250 Bounty Hunters Super High Roller - A9o - PKO ITM FT"
 },
@@ -608,48 +596,8 @@
 "name": "Hey - $5,250 Bounty Hunters Super High Roller - Q7s - PKO 50%+ left"
 },
 {
-"slug": "hey-100k-shr-bb-17-left",
-"name": "Hey - 100K SHR - BB 17 Left"
-},
-{
-"slug": "hey-100k-shr-bu-17-left",
-"name": "Hey - 100K SHR - BU 17 Left"
-},
-{
-"slug": "hey-100k-shr-co-17-left",
-"name": "Hey - 100K SHR - CO 17 Left"
-},
-{
-"slug": "hey-100k-shr-sb-17-left",
-"name": "Hey - 100K SHR - SB 17 Left"
-},
-{
-"slug": "hey-100k-shr-utg-17-left",
-"name": "Hey - 100K SHR - UTG 17 Left"
-},
-{
 "slug": "hey-apt-online-1-050-bounty-hr-7-handed-hyper-turbo-k9s-pko-18-24-left",
 "name": "Hey - APT Online $1,050 Bounty HR 7-Handed - Hyper Turbo - K9s - PKO 18% - 24% left"
-},
-{
-"slug": "hey-ggmasters-bb",
-"name": "Hey - GGMasters - BB"
-},
-{
-"slug": "hey-ggmasters-sb",
-"name": "Hey - GGMasters - SB"
-},
-{
-"slug": "hey-ggmillion-bb",
-"name": "Hey - GGMillion$ - BB"
-},
-{
-"slug": "hey-ggmillion-bu",
-"name": "Hey - GGMillion$ - BU"
-},
-{
-"slug": "hey-ggmillion-co",
-"name": "Hey - GGMillion$ - CO"
 },
 {
 "slug": "hey-ggmillion-high-rollers-10-000-1m-gtd-55-classic-itm-ft",
@@ -710,14 +658,6 @@
 {
 "slug": "hey-ggmillion-high-rollers-10-000-2m-gtd-2-day-event-t9o-classic-itm-ft",
 "name": "Hey - GGMillion$ High Rollers $10,000, $2M GTD [2-Day Event] - T9o - Classic ITM FT"
-},
-{
-"slug": "hey-ggmillion-sb",
-"name": "Hey - GGMillion$ - SB"
-},
-{
-"slug": "hey-ggmillion-utg",
-"name": "Hey - GGMillion$ - UTG"
 },
 {
 "slug": "hey-ggmillion-high-rollers-10-000-2m-gtd-55-classic-25-36-left",
@@ -1270,26 +1210,6 @@
 {
 "slug": "selouan-5-250-bounty-hunters-super-high-roller-k6o-pko-25-36-left",
 "name": "Selouan - $5,250 Bounty Hunters Super High Roller - K6o - PKO 25% - 36% left"
-},
-{
-"slug": "selouan-100k-shr-bb-17-left",
-"name": "Selouan - 100K SHR - BB 17 Left"
-},
-{
-"slug": "selouan-100k-shr-bu-17-left",
-"name": "Selouan - 100K SHR - BU 17 Left"
-},
-{
-"slug": "selouan-100k-shr-co-17-left",
-"name": "Selouan - 100K SHR - CO 17 Left"
-},
-{
-"slug": "selouan-100k-shr-sb-17-left",
-"name": "Selouan - 100K SHR - SB 17 Left"
-},
-{
-"slug": "selouan-100k-shr-utg-17-left",
-"name": "Selouan - 100K SHR - UTG 17 Left"
 },
 {
 "slug": "selouan-3way-classic-itm-ft",
