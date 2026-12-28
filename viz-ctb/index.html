@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Visualizador HRC - CTB</title></head>
+<body><script>
+// Usa a página do ../viz/ (toda mudança feita lá vale aqui), com o index.json e as árvores desta pasta.
+fetch('../viz/index.html').then(r=>{if(!r.ok)throw new Error(r.status);return r.text()}).then(t=>{
+  t=t.replaceAll('Visualizador HRC','Visualizador HRC - CTB');
+  document.open();document.write(t);document.close();
+}).catch(e=>{document.body.textContent='Não consegui carregar o Visualizador ('+e.message+')'});
+</script></body></html>

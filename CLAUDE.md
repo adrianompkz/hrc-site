@@ -15,6 +15,7 @@ Responder sempre em português.
 - `trainer-drii/` — Trainer pessoal do usuário (dr.drii), separado do Veg Pool: `index.html` só carrega o `../trainer/index.html` (mudança no site vale para os dois; troca título, chave do localStorage e rótulo do link),
   com `index.json` e slims próprios. Mãos dele NUNCA vão para `trainer/`; as árvores ficam no mesmo `viz/`, com nome "dr.drii - …".
   Modo Geral dele: `trainer-drii/geral.json` e `trainer-drii/geral/` (funções `mao()` e `gravar()` do geral.py, com a pasta trocada).
+- `viz-ctb/` — Visualizador só das mãos do CTB (pedido do usuário, 28/12/2026): `index.html` só carrega o `../viz/index.html`; `index.json` e árvores `.txt` próprios. Mãos do CTB NUNCA vão para `viz/` nem `trainer/`.
 - `.nojekyll` — não apagar (sem ele o GitHub Pages ignora alguns arquivos).
 
 ## Limites
