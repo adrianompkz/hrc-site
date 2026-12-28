@@ -53,5 +53,11 @@
 "gg-daily-hyper-a4s-classic-itm-multi-table":[{"p":"HJ","t":"HERO HJ open","spec":"","cat":"RFI"},{"p":"CO","t":"HERO CO vs HJ open 2bb","spec":"HJ R2","cat":"vs Open"}],
 "gg-daily-classic-a9o-classic-itm-multi-table":[{"p":"HJ","t":"HERO HJ open","spec":"","cat":"RFI"},{"p":"BU","t":"HERO BU vs HJ open 2bb","spec":"HJ R2","cat":"vs Open"},{"p":"SB","t":"HERO SB vs BU 3bet 6,5bb","spec":"HJ R2,BU R6.5","cat":"vs 3bet"},{"p":"HJ","t":"HERO HJ vs BU 3bet 6,5bb","spec":"HJ R2,BU R6.5","cat":"vs 3bet"}],
 "gg-daily-classic-q4o-classic-itm-multi-table":[{"p":"BU","t":"HERO BU open","spec":"","cat":"RFI"},{"p":"BB","t":"HERO BB vs BU open 2bb","spec":"BU R2","cat":"vs Open"},{"p":"BU","t":"HERO BU vs BB 3bet 9bb","spec":"BU R2,BB R9","cat":"vs 3bet"}],
-"gg-daily-hyper-kqo-classic-itm-multi-table":[{"p":"HJ","t":"HERO HJ open","spec":"","cat":"RFI"},{"p":"BU","t":"HERO BU vs HJ open all-in","spec":"HJ R2.7","cat":"vs Open"},{"p":"BB","t":"HERO BB vs BU 3bet all-in","spec":"HJ R2.7,BU R9","cat":"vs 3bet"}]
+"gg-daily-hyper-kqo-classic-itm-multi-table":[{"p":"HJ","t":"HERO HJ open","spec":"","cat":"RFI"},{"p":"BU","t":"HERO BU vs HJ open all-in","spec":"HJ R2.7","cat":"vs Open"},{"p":"BB","t":"HERO BB vs BU 3bet all-in","spec":"HJ R2.7,BU R9","cat":"vs 3bet"}],
+"pokerstars-nlhe-k6o-classic-itm-2-tables":[{"p":"SB","t":"HERO SB open","spec":"","cat":"RFI"},{"p":"BB","t":"HERO BB vs SB open all-in","spec":"SB R13.9","cat":"vs Open"}],
+"pokerstars-nlhe-a8s-classic-itm-2-tables":[{"p":"CO","t":"HERO CO open","spec":"","cat":"RFI"},{"p":"BU","t":"HERO BU vs CO open 2bb","spec":"CO R2","cat":"vs Open"}],
+"partypoker-daily-legends-j9o-classic-bubble-17-left":[{"p":"SB","t":"HERO SB open","spec":"","cat":"RFI"}],
+"partypoker-daily-legends-kjs-classic-itm-multi-table":[{"p":"HJ","t":"HERO HJ open","spec":"","cat":"RFI"},{"p":"CO","t":"HERO CO vs HJ open 2bb","spec":"HJ R2","cat":"vs Open"},{"p":"HJ","t":"HERO HJ vs CO 3bet all-in","spec":"HJ R2,CO R16","cat":"vs 3bet"}],
+"partypoker-daily-legends-kto-classic-itm-multi-table":[{"p":"CO","t":"HERO CO open","spec":"","cat":"RFI"},{"p":"BU","t":"HERO BU vs CO open 2bb","spec":"CO R2","cat":"vs Open"}],
+"partypoker-daily-legends-q5o-classic-itm-multi-table":[{"p":"SB","t":"HERO SB open","spec":"","cat":"RFI"},{"p":"BB","t":"HERO BB vs SB open 3bb","spec":"SB R3","cat":"vs Open"}]
 }
