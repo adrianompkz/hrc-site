@@ -178,9 +178,10 @@ const setView=m=>{VIEW=m;$('vS').classList.toggle('on',m==='s');$('vE').classLis
 $('vS').onclick=()=>setView('s');$('vE').onclick=()=>setView('e');
 let BF=null;
 function bfColor(b){ // degraus do HRC por RP (medidos no print da Mão 7)
-  if(BOUNTY){const rp=(b/(b+1)-0.5)*100; // PKO: escala medida nos prints do HRC (JTs/A9o, 01/12/2026)
-    for(const [t,v] of [[-9,117],[-5,148],[-3.5,193],[-1,209],[4.5,224],[10.1,239]])if(rp<t)return [v,255,v];}
-  const rp=(b/(b+1)-0.5)*100,G=[[0.5,117],[0.75,133],[1.0,148],[1.4,163],[2.05,178],[3.0,193],[4.4,209],[7.5,224],[10.1,239]],R=[[12.05,239],[14.2,224],[15.5,209],[16.3,194],[17,179],[17.5,163],[17.8,148],[18,133]];
+  if(BOUNTY&&b<1.5){ // PKO: o verde vai do MENOR BF da tabela (no máximo 0,943) até 1,50 (conferido em 11 prints do HRC, 28/12/2026)
+    const mn=Math.min(0.943,...BF.flat().filter(x=>x!==null)),f=(b-mn)/(1.5-mn);
+    for(const [t,v] of [[0.138,117],[0.161,133],[0.18,148],[0.205,163],[0.246,178],[0.33,193],[0.445,209],[0.738,224],[9,239]])if(f<t)return [v,255,v];}
+  const rp=(b/(b+1)-0.5)*100,G=[[0.5,117],[0.75,133],[1.0,148],[1.4,163],[2.05,178],[3.0,193],[4.4,209],[7.5,224],[10,239]],R=[[12.05,239],[14.2,224],[15.5,209],[16.3,194],[17,179],[17.5,163],[17.8,148],[18,133]];
   for(const [t,v] of G)if(rp<t)return [v,255,v];
   for(const [t,v] of R)if(rp<t)return [255,v,v];
   return [255,117,117]}

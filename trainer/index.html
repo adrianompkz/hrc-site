@@ -411,8 +411,11 @@ function answer(k,replay){
   $('ph').hidden=true;$('nxw').innerHTML='<button class="nx" id="nx">Próxima mão</button>';
   $('nx').onclick=next;$('nx').focus();drawTable();drawGrid();
 }
-function bfColor(b){
-  const rp=(b/(b+1)-0.5)*100,G=[[0.5,117],[0.75,133],[1.0,148],[1.4,163],[2.05,178],[3.0,193],[4.4,209],[7.5,224],[10.1,239]],Rr=[[12.05,239],[14.2,224],[15.5,209],[16.3,194],[17,179],[17.5,163],[17.8,148],[18,133]];
+function bfColor(b,T){
+  if((T.hd.bounties||[]).length&&b<1.5){ // PKO: o verde vai do MENOR BF da tabela (no máximo 0,943) até 1,50 (conferido em 11 prints do HRC, 28/12/2026)
+    const mn=Math.min(0.943,...T.BF.flat().filter(x=>x!==null)),f=(b-mn)/(1.5-mn);
+    for(const [t,v] of [[0.138,117],[0.161,133],[0.18,148],[0.205,163],[0.246,178],[0.33,193],[0.445,209],[0.738,224],[9,239]])if(f<t)return [v,255,v];}
+  const rp=(b/(b+1)-0.5)*100,G=[[0.5,117],[0.75,133],[1.0,148],[1.4,163],[2.05,178],[3.0,193],[4.4,209],[7.5,224],[10,239]],Rr=[[12.05,239],[14.2,224],[15.5,209],[16.3,194],[17,179],[17.5,163],[17.8,148],[18,133]];
   for(const [t,v] of G)if(rp<t)return [v,255,v];for(const [t,v] of Rr)if(rp<t)return [255,v,v];return [255,117,117]}
 function drawBF(){
   const {T,h}=cur,R0=cur.R,B=T.BF,el=$('bf');if(!B){el.textContent='Sem bubble factors para essa mão.';$('bfs').innerHTML='';return}
@@ -420,11 +423,11 @@ function drawBF(){
   let o='<table class="bft"><tr><th></th>'+T.names.map((nm,j)=>`<th>${nm}<small>${bb(j)}</small></th>`).join('')+'</tr>';
   for(let i=0;i<n;i++){o+=`<tr class="${i===hi?'me':''}"><th>${T.names[i]}<small>${bb(i)}</small></th>`;
     for(let j=0;j<n;j++){const b=B[i][j];if(i===j||b===null){o+='<td style="background:#d0d0d0"></td>';continue}
-      const rp=(b/(b+1)-0.5)*100;o+=`<td style="background:${rgb(bfColor(b))}"><b>${fmt(b,2)}</b><small>${rp>=0?'+':''}${fmt(rp,1)}%</small></td>`}
+      const rp=(b/(b+1)-0.5)*100;o+=`<td style="background:${rgb(bfColor(b,T))}"><b>${fmt(b,2)}</b><small>${rp>=0?'+':''}${fmt(rp,1)}%</small></td>`}
     o+='</tr>'}
   el.innerHTML=o+'</table>';
   const vs=[];for(let j=0;j<n;j++){if(j===hi||R0.fold[j]||B[hi][j]===null)continue;const b=B[hi][j],rp=(b/(b+1)-0.5)*100;
-    vs.push(`<span class="bc" style="background:${rgb(bfColor(b))}">vs ${T.names[j]} <b>${rp>=0?'+':''}${fmt(rp,1)}%</b></span>`)}
+    vs.push(`<span class="bc" style="background:${rgb(bfColor(b,T))}">vs ${T.names[j]} <b>${rp>=0?'+':''}${fmt(rp,1)}%</b></span>`)}
   $('bfs').innerHTML=vs.length?'<span>RPs Hero:</span>'+vs.join(''):'';
 }
 const vils=()=>{const {T,R,h}=cur,hi=T.names.indexOf(h.hero);return R.vlast.map((l,p)=>l&&!R.fold[p]&&p!==hi?p:-1).filter(p=>p>=0)};
