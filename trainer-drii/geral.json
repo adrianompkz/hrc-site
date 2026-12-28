@@ -59,5 +59,6 @@
 "partypoker-daily-legends-j9o-classic-bubble-17-left":[{"p":"SB","t":"HERO SB open","spec":"","cat":"RFI"}],
 "partypoker-daily-legends-kjs-classic-itm-multi-table":[{"p":"HJ","t":"HERO HJ open","spec":"","cat":"RFI"},{"p":"CO","t":"HERO CO vs HJ open 2bb","spec":"HJ R2","cat":"vs Open"},{"p":"HJ","t":"HERO HJ vs CO 3bet all-in","spec":"HJ R2,CO R16","cat":"vs 3bet"}],
 "partypoker-daily-legends-kto-classic-itm-multi-table":[{"p":"CO","t":"HERO CO open","spec":"","cat":"RFI"},{"p":"BU","t":"HERO BU vs CO open 2bb","spec":"CO R2","cat":"vs Open"}],
-"partypoker-daily-legends-q5o-classic-itm-multi-table":[{"p":"SB","t":"HERO SB open","spec":"","cat":"RFI"},{"p":"BB","t":"HERO BB vs SB open 3bb","spec":"SB R3","cat":"vs Open"}]
+"partypoker-daily-legends-q5o-classic-itm-multi-table":[{"p":"SB","t":"HERO SB open","spec":"","cat":"RFI"},{"p":"BB","t":"HERO BB vs SB open 3bb","spec":"SB R3","cat":"vs Open"}],
+"pokerstars-hotter-hyper-a8s-classic-18-24-left":[{"p":"MP","t":"HERO MP open","spec":"","cat":"RFI"},{"p":"BB","t":"HERO BB vs MP open 2bb","spec":"MP R2","cat":"vs Open"}]
 }
