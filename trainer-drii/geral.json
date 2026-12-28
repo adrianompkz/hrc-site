@@ -50,5 +50,8 @@
 "gg-daily-classic-88-classic-bubble-17-left":[{"p":"EP","t":"HERO EP open","spec":"","cat":"RFI"},{"p":"BU","t":"HERO BU vs EP open all-in","spec":"EP R12.9","cat":"vs Open"},{"p":"SB","t":"HERO SB vs BU 3bet all-in","spec":"EP R12.9,BU R40.9","cat":"vs 3bet"}],
 "gg-daily-hyper-aqo-classic-bubble-17-left":[{"p":"UTG","t":"HERO UTG open","spec":"","cat":"RFI"},{"p":"HJ","t":"HERO HJ vs UTG open 2bb","spec":"UTG R2","cat":"vs Open"}],
 "gg-daily-hyper-kto-classic-itm-multi-table":[{"p":"CO","t":"HERO CO open","spec":"","cat":"RFI"},{"p":"BU","t":"HERO BU vs CO open 2bb","spec":"CO R2","cat":"vs Open"},{"p":"BU","t":"HERO BU vs CO open all-in","spec":"CO R15.8","cat":"vs Open"}],
-"gg-daily-hyper-a4s-classic-itm-multi-table":[{"p":"HJ","t":"HERO HJ open","spec":"","cat":"RFI"},{"p":"CO","t":"HERO CO vs HJ open 2bb","spec":"HJ R2","cat":"vs Open"}]
+"gg-daily-hyper-a4s-classic-itm-multi-table":[{"p":"HJ","t":"HERO HJ open","spec":"","cat":"RFI"},{"p":"CO","t":"HERO CO vs HJ open 2bb","spec":"HJ R2","cat":"vs Open"}],
+"gg-daily-classic-a9o-classic-itm-multi-table":[{"p":"HJ","t":"HERO HJ open","spec":"","cat":"RFI"},{"p":"BU","t":"HERO BU vs HJ open 2bb","spec":"HJ R2","cat":"vs Open"},{"p":"SB","t":"HERO SB vs BU 3bet 6,5bb","spec":"HJ R2,BU R6.5","cat":"vs 3bet"},{"p":"HJ","t":"HERO HJ vs BU 3bet 6,5bb","spec":"HJ R2,BU R6.5","cat":"vs 3bet"}],
+"gg-daily-classic-q4o-classic-itm-multi-table":[{"p":"BU","t":"HERO BU open","spec":"","cat":"RFI"},{"p":"BB","t":"HERO BB vs BU open 2bb","spec":"BU R2","cat":"vs Open"},{"p":"BU","t":"HERO BU vs BB 3bet 9bb","spec":"BU R2,BB R9","cat":"vs 3bet"}],
+"gg-daily-hyper-kqo-classic-itm-multi-table":[{"p":"HJ","t":"HERO HJ open","spec":"","cat":"RFI"},{"p":"BU","t":"HERO BU vs HJ open all-in","spec":"HJ R2.7","cat":"vs Open"},{"p":"BB","t":"HERO BB vs BU 3bet all-in","spec":"HJ R2.7,BU R9","cat":"vs 3bet"}]
 }

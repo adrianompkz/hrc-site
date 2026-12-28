@@ -8,12 +8,20 @@
 "name": "dr.drii - GG Daily Classic - A5o - Classic ITM 2 tables"
 },
 {
+"slug": "gg-daily-classic-a9o-classic-itm-multi-table",
+"name": "dr.drii - GG Daily Classic - A9o - Classic ITM Multi-Table"
+},
+{
 "slug": "gg-daily-classic-ajo-sb-classic-itm-multi-table",
 "name": "dr.drii - GG Daily Classic - AJo (SB) - Classic ITM Multi-Table"
 },
 {
 "slug": "gg-daily-classic-ajo-classic-itm-multi-table",
 "name": "dr.drii - GG Daily Classic - AJo - Classic ITM Multi-Table"
+},
+{
+"slug": "gg-daily-classic-q4o-classic-itm-multi-table",
+"name": "dr.drii - GG Daily Classic - Q4o - Classic ITM Multi-Table"
 },
 {
 "slug": "gg-daily-classic-qto-classic-itm-multi-table",
@@ -30,6 +38,10 @@
 {
 "slug": "gg-daily-hyper-aqo-classic-bubble-17-left",
 "name": "dr.drii - GG Daily Hyper - AQo - Classic Bubble - 17% left"
+},
+{
+"slug": "gg-daily-hyper-kqo-classic-itm-multi-table",
+"name": "dr.drii - GG Daily Hyper - KQo - Classic ITM Multi-Table"
 },
 {
 "slug": "gg-daily-hyper-kto-classic-itm-multi-table",
