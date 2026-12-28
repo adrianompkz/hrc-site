@@ -1,7 +1,23 @@
 [
 {
+"slug": "gg-daily-classic-a5o-classic-itm-2-tables",
+"name": "dr.drii - GG Daily Classic - A5o - Classic ITM 2 tables"
+},
+{
+"slug": "gg-daily-classic-ajo-classic-itm-multi-table",
+"name": "dr.drii - GG Daily Classic - AJo - Classic ITM Multi-Table"
+},
+{
+"slug": "gg-daily-classic-qto-classic-itm-multi-table",
+"name": "dr.drii - GG Daily Classic - QTo - Classic ITM Multi-Table"
+},
+{
 "slug": "pokerstars-deep-stacks-a7s-classic-itm-2-tables",
 "name": "dr.drii - PokerStars Deep Stacks - A7s - Classic ITM 2 tables"
+},
+{
+"slug": "pokerstars-deep-stacks-aqs-classic-itm-multi-table",
+"name": "dr.drii - PokerStars Deep Stacks - AQs - Classic ITM Multi-Table"
 },
 {
 "slug": "pokerstars-deep-stacks-j4s-classic-itm-2-tables",
@@ -30,6 +46,10 @@
 {
 "slug": "pokerstars-hotter-hyper-qjs-classic-18-24-left",
 "name": "dr.drii - PokerStars Hotter Hyper - QJs - Classic 18% - 24% left"
+},
+{
+"slug": "pokerstars-mini-sunday-fenomeno-aqo-classic-18-24-left",
+"name": "dr.drii - PokerStars Mini Sunday Fenomeno - AQo - Classic 18% - 24% left"
 },
 {
 "slug": "dr-drii-188-wpt-mystery-millions-day-1-3m-gtd-qjs-mystery-bubble",
