@@ -61,5 +61,12 @@
 "partypoker-daily-legends-kto-classic-itm-multi-table":[{"p":"CO","t":"HERO CO open","spec":"","cat":"RFI"},{"p":"BU","t":"HERO BU vs CO open 2bb","spec":"CO R2","cat":"vs Open"}],
 "partypoker-daily-legends-q5o-classic-itm-multi-table":[{"p":"SB","t":"HERO SB open","spec":"","cat":"RFI"},{"p":"BB","t":"HERO BB vs SB open 3bb","spec":"SB R3","cat":"vs Open"}],
 "pokerstars-hotter-hyper-a8s-classic-18-24-left":[{"p":"MP","t":"HERO MP open","spec":"","cat":"RFI"},{"p":"BB","t":"HERO BB vs MP open 2bb","spec":"MP R2","cat":"vs Open"}],
-"coinpoker-bencb-crusher-qjo-classic-25-36-left":[{"p":"MP","t":"HERO MP open","spec":"","cat":"RFI"},{"p":"SB","t":"HERO SB vs MP open 2bb","spec":"MP R2","cat":"vs Open"}]
+"coinpoker-bencb-crusher-qjo-classic-25-36-left":[{"p":"MP","t":"HERO MP open","spec":"","cat":"RFI"},{"p":"SB","t":"HERO SB vs MP open 2bb","spec":"MP R2","cat":"vs Open"}],
+"pokerstars-nlhe-a5s-classic-itm-2-tables":[{"p":"UTG","t":"HERO UTG open","spec":"","cat":"RFI"},{"p":"BB","t":"HERO BB vs UTG open all-in","spec":"UTG R14.9","cat":"vs Open"}],
+"coinpoker-hyper-aks-classic-itm-2-tables":[{"p":"SB","t":"HERO SB open","spec":"","cat":"RFI"},{"p":"BB","t":"HERO BB vs SB open 2,5bb","spec":"SB R2.5","cat":"vs Open"}],
+"coinpoker-hyper-ajo-classic-itm-2-tables":[{"p":"CO","t":"HERO CO open","spec":"","cat":"RFI"}],
+"coinpoker-hyper-ato-classic-itm-2-tables":[{"p":"CO","t":"HERO CO open","spec":"","cat":"RFI"},{"p":"BU","t":"HERO BU vs CO open 2bb","spec":"CO R2","cat":"vs Open"}],
+"coinpoker-hyper-k9s-classic-itm-2-tables":[{"p":"BU","t":"HERO BU open","spec":"","cat":"RFI"},{"p":"SB","t":"HERO SB vs BU open 2bb","spec":"BU R2","cat":"vs Open"}],
+"coinpoker-hyper-jto-classic-itm-2-tables":[{"p":"CO","t":"HERO CO open","spec":"","cat":"RFI"}],
+"coinpoker-hyper-q8o-classic-itm-2-tables":[{"p":"BU","t":"HERO BU open","spec":"","cat":"RFI"}]
 }
