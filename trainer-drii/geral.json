@@ -68,5 +68,8 @@
 "coinpoker-hyper-ato-classic-itm-2-tables":[{"p":"CO","t":"HERO CO open","spec":"","cat":"RFI"},{"p":"BU","t":"HERO BU vs CO open 2bb","spec":"CO R2","cat":"vs Open"}],
 "coinpoker-hyper-k9s-classic-itm-2-tables":[{"p":"BU","t":"HERO BU open","spec":"","cat":"RFI"},{"p":"SB","t":"HERO SB vs BU open 2bb","spec":"BU R2","cat":"vs Open"}],
 "coinpoker-hyper-jto-classic-itm-2-tables":[{"p":"CO","t":"HERO CO open","spec":"","cat":"RFI"}],
-"coinpoker-hyper-q8o-classic-itm-2-tables":[{"p":"BU","t":"HERO BU open","spec":"","cat":"RFI"}]
+"coinpoker-hyper-q8o-classic-itm-2-tables":[{"p":"BU","t":"HERO BU open","spec":"","cat":"RFI"}],
+"coinpoker-hyper-66-classic-bubble-17-left":[{"p":"BU","t":"HERO BU open","spec":"","cat":"RFI"},{"p":"SB","t":"HERO SB vs BU open all-in","spec":"BU R16.64","cat":"vs Open"}],
+"coinpoker-hyper-ajs-classic-18-24-left":[{"p":"HJ","t":"HERO HJ open","spec":"","cat":"RFI"}],
+"coinpoker-hyper-k8s-classic-itm-multi-table":[{"p":"BU","t":"HERO BU open","spec":"","cat":"RFI"}]
 }
